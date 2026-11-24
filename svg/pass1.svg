@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="320" viewBox="0 0 540 320" font-family="sans-serif">
+<title>FM partition: cut=3, PART0=5 cells, PART1=3 cells</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="60" y="35" font-size="20" font-weight="bold">FM partition: cut=3, PART0=5 cells, PART1=3 cells</text>
+<rect x="6.0" y="56.0" width="248.0" height="178.0" rx="12" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="16.0" y="76.0" font-size="14" font-weight="bold" fill="#2b6cb0">PART0 (5 cells)</text>
+<rect x="316.0" y="56.0" width="178.0" height="178.0" rx="12" fill="#fff4ec" stroke="#dd6b20" stroke-width="1.5"/>
+<text x="326.0" y="76.0" font-size="14" font-weight="bold" fill="#dd6b20">PART1 (3 cells)</text>
+<line x1="405.0" y1="110.0" x2="370.0" y2="110.0" stroke="#a0aec0" stroke-width="1"/>
+<line x1="405.0" y1="110.0" x2="440.0" y2="110.0" stroke="#a0aec0" stroke-width="1"/>
+<circle cx="405.0" cy="110.0" r="3" fill="#a0aec0"/>
+<text x="409.0" y="106.0" font-size="9" fill="#a0aec0">n2</text>
+<line x1="95.0" y1="180.0" x2="60.0" y2="180.0" stroke="#a0aec0" stroke-width="1"/>
+<line x1="95.0" y1="180.0" x2="130.0" y2="180.0" stroke="#a0aec0" stroke-width="1"/>
+<circle cx="95.0" cy="180.0" r="3" fill="#a0aec0"/>
+<text x="99.0" y="176.0" font-size="9" fill="#a0aec0">n4</text>
+<line x1="165.0" y1="110.0" x2="130.0" y2="110.0" stroke="#a0aec0" stroke-width="1"/>
+<line x1="165.0" y1="110.0" x2="200.0" y2="110.0" stroke="#a0aec0" stroke-width="1"/>
+<circle cx="165.0" cy="110.0" r="3" fill="#a0aec0"/>
+<text x="169.0" y="106.0" font-size="9" fill="#a0aec0">n6</text>
+<line x1="370.0" y1="145.0" x2="370.0" y2="110.0" stroke="#a0aec0" stroke-width="1"/>
+<line x1="370.0" y1="145.0" x2="370.0" y2="180.0" stroke="#a0aec0" stroke-width="1"/>
+<circle cx="370.0" cy="145.0" r="3" fill="#a0aec0"/>
+<text x="374.0" y="141.0" font-size="9" fill="#a0aec0">n7</text>
+<line x1="186.7" y1="110.0" x2="60.0" y2="110.0" stroke="#e53e3e" stroke-width="2.2"/>
+<line x1="186.7" y1="110.0" x2="130.0" y2="110.0" stroke="#e53e3e" stroke-width="2.2"/>
+<line x1="186.7" y1="110.0" x2="370.0" y2="110.0" stroke="#e53e3e" stroke-width="2.2"/>
+<circle cx="186.7" cy="110.0" r="3" fill="#e53e3e"/>
+<text x="190.7" y="106.0" font-size="9" fill="#e53e3e">n1</text>
+<line x1="233.3" y1="133.3" x2="440.0" y2="110.0" stroke="#e53e3e" stroke-width="2.2"/>
+<line x1="233.3" y1="133.3" x2="200.0" y2="110.0" stroke="#e53e3e" stroke-width="2.2"/>
+<line x1="233.3" y1="133.3" x2="60.0" y2="180.0" stroke="#e53e3e" stroke-width="2.2"/>
+<circle cx="233.3" cy="133.3" r="3" fill="#e53e3e"/>
+<text x="237.3" y="129.3" font-size="9" fill="#e53e3e">n3</text>
+<line x1="186.7" y1="156.7" x2="130.0" y2="180.0" stroke="#e53e3e" stroke-width="2.2"/>
+<line x1="186.7" y1="156.7" x2="370.0" y2="180.0" stroke="#e53e3e" stroke-width="2.2"/>
+<line x1="186.7" y1="156.7" x2="60.0" y2="110.0" stroke="#e53e3e" stroke-width="2.2"/>
+<circle cx="186.7" cy="156.7" r="3" fill="#e53e3e"/>
+<text x="190.7" y="152.7" font-size="9" fill="#e53e3e">n5</text>
+<circle cx="60.0" cy="110.0" r="14" fill="white" stroke="#2b6cb0" stroke-width="2"/>
+<text x="60.0" y="110.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">a</text>
+<circle cx="130.0" cy="110.0" r="14" fill="white" stroke="#2b6cb0" stroke-width="2"/>
+<text x="130.0" y="110.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">b</text>
+<circle cx="370.0" cy="110.0" r="14" fill="white" stroke="#dd6b20" stroke-width="2"/>
+<text x="370.0" y="110.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">c</text>
+<circle cx="440.0" cy="110.0" r="14" fill="white" stroke="#dd6b20" stroke-width="2"/>
+<text x="440.0" y="110.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">d</text>
+<circle cx="200.0" cy="110.0" r="14" fill="white" stroke="#2b6cb0" stroke-width="2"/>
+<text x="200.0" y="110.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">e</text>
+<circle cx="60.0" cy="180.0" r="14" fill="white" stroke="#2b6cb0" stroke-width="2"/>
+<text x="60.0" y="180.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">f</text>
+<circle cx="130.0" cy="180.0" r="14" fill="white" stroke="#2b6cb0" stroke-width="2"/>
+<text x="130.0" y="180.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">g</text>
+<circle cx="370.0" cy="180.0" r="14" fill="white" stroke="#dd6b20" stroke-width="2"/>
+<text x="370.0" y="180.0" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="central">h</text>
+<text x="60" y="275" font-size="12" font-weight="bold">Legend</text>
+<line x1="130" y1="271" x2="160" y2="271" stroke="#e53e3e" stroke-width="2.2"/>
+<text x="166" y="275" font-size="12">cut net</text>
+<line x1="240" y1="271" x2="270" y2="271" stroke="#a0aec0" stroke-width="1"/>
+<text x="276" y="275" font-size="12">uncut net</text>
+<circle cx="370" cy="271" r="5" fill="white" stroke="#2b6cb0" stroke-width="2"/>
+<text x="380" y="275" font-size="12">PART0 cell</text>
+<circle cx="470" cy="271" r="5" fill="white" stroke="#dd6b20" stroke-width="2"/>
+<text x="480" y="275" font-size="12">PART1 cell</text>
+<circle cx="570" cy="271" r="3" fill="#718096"/>
+<text x="578" y="275" font-size="12">net centre</text>
+</svg>
