@@ -1,3 +1,6 @@
+
+#TODO!!!!! CHOOSE INITIAL PARTITION FOR CASES WHERE THERE ISNT ONE!!!
+
 import math
 import heapq
 
@@ -29,16 +32,16 @@ class GainBuckets:
 
 
     def remove(self, cell):
-        del self.gain[cell] 
-        del self.part[cell]
+        del self.gains[cell] 
+        del self.parts[cell]
 
 
     def update(self, cell, delta):
-        part = self.part[cell]
+        part = self.parts[cell]
 
-        self.gain[cell] += delta  
+        self.gains[cell] += delta  
 
-        index = self.gain[cell] + self.pmax
+        index = self.gains[cell] + self.pmax
 
         heapq.heappush(self.heaps[part][index], cell)
 
@@ -80,11 +83,11 @@ class FM:
         self.netlist = netlist
         self.n = len(self.netlist.cell_names)
 
-        self.upper_bound = math.ceil(0.6 * n)
-        self.lower_bound = math.floor(0.4 * n)
+        self.upper_bound = math.ceil(0.6 * self.n)
+        self.lower_bound = math.floor(0.4 * self.n)
 
         #build nets of each cell from the netlist
-        self.cell_nets = [[] for _ in range(n)]
+        self.cell_nets = [[] for _ in range(self.n)]
         for net, cells in enumerate(self.netlist.net_cells):
             for cell in cells:
                 self.cell_nets[cell].append(net)
@@ -309,8 +312,8 @@ class FM:
         #return 2 lists of cells names for eeach partition
         names = self.netlist.cell_names
 
-        part0 = [names[c] for c in range(len(names)) if self.cell_part[c] == 0]
-        part1 = [names[c] for c in range(len(names)) if self.cell_part[c] == 1]
-        
+        part0 = [names[c] for c in range(len(names)) if self.cell_parts[c] == 0]
+        part1 = [names[c] for c in range(len(names)) if self.cell_parts[c] == 1]
+
         return part0, part1 
 
