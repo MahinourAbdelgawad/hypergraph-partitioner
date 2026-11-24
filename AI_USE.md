@@ -3,3 +3,4 @@ date | tool | what was asked | what was kept |
 |Nov 23 |Claude Sonnet 5.5 |input parser (parser.py) | whole file kept as is| 
 |Nov 23 |Claude Sonnet 5.5 |draw module (draw.py) | file kept as is with bug fixes after testing| 
 |Nov 23 |Copilot GPT-5.3-Codex| tests for parser and draw, and partition generator for testing | kept as is| 
+|Nov 23 |Claude Sonnet 5.5| syntax aid for using heaps in gainbuckets | syntax| 

@@ -1,23 +1,78 @@
 import math
- 
+import heapq
+
 class GainBuckets:
     def __init__(self, pmax):
-        pass
+        self.pmax = pmax 
+
+        #2 min heaps each of size 2*pmax + 1 (-pmax to pmax)
+        self.heaps = [ 
+            [[] for _ in range(2 * pmax + 1)] for _ in range(2)
+        ] 
+
+        self.max_gain = [-1, -1] #the bucket having a cell of highest gain. 
+        self.gains = {}
+        self.parts = {}
 
 
     def insert(self, cell, part, gain):
-        pass 
+        self.gains[cell] = gain
+        self.parts[cell] = part 
+
+        #gain goes from -pmax to pmax
+        index = gain + self.pmax  
+
+        heapq.heappush(self.heaps[part][index], cell)
+
+        if index > self.max_gain[part]:
+            self.max_gain[part] = index 
 
 
     def remove(self, cell):
-        pass 
+        del self.gain[cell] 
+        del self.part[cell]
 
 
     def update(self, cell, delta):
-        pass 
+        part = self.part[cell]
+
+        self.gain[cell] += delta  
+
+        index = self.gain[cell] + self.pmax
+
+        heapq.heappush(self.heaps[part][index], cell)
+
+        if index > self.max_gain[part]:
+            self.max_gain[part] = index
+
+
+    def get_gain(self, cell):
+        return self.gains[cell]
+    
 
     def get_best(self, part):
-        pass 
+        index = self.max_gain[part]
+        
+        while index >= 0:
+            heap = self.heaps[part][index]
+            gain = index - self.pmax
+
+            while heap:
+                cell = heap[0]
+
+                #value might be stale bc update doesnt delete old entry and remove doesnt edit the heaps
+                if self.gains.get(cell) == gain and self.parts.get(cell) == part:
+                    self.max_gain[part] = index 
+                    return cell 
+
+                #vlaue is still, pop from heap
+                heapq.heappop(heap)
+
+            index -= 1
+
+        self.max_gain[part] = -1 
+        return None 
+
 
 
 
