@@ -1,12 +1,37 @@
 # Hypergraph Partitioner Using Fiduccia–Mattheyses
 
-Checkpoint 1: Nov 26 (core  cases, repo, commits)
-- [ ] run.py is at the top level
-- [ ] core cases pass as run by python3 grade.py <grader name> --sub /path/to/your repo --only core
+**Python version:** 3.12.3
+
+**Current state:** All core cases pass.
+
+**Whats left:** Choosing an initial partition when no initial partition is given
+
+## Run the Grader
+```bash
+cd option3_fm
+python3 grade.py fm --sub .. --only core
+```
+
+## Run One FM Pass
+```bash
+python3 run.py pass FILE
+```
+
+## Run the Full FM Algorithm
+```bash
+python3 run.py part FILE
+```
+
+## Draw a Partition as SVG
+```bash
+python3 run.py draw NETLIST_FILE PARTITION_FILE
+```
+
+## Run Unit Tests
+```bash
+python3 -m unittest discover -s tests -v
+```
 
 
-To-Do:
-- [ ] read and understand algorithm
-- [ ] read handout and understand reqs
-- [ ] implement
+
 
