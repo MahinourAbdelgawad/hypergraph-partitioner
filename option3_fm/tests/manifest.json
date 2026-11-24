@@ -1,0 +1,46 @@
+{
+ "fm": {
+  "core": [
+   {
+    "id": "pass1",
+    "input": "visible/pass1.txt",
+    "hidden": false,
+    "check": "exact",
+    "expected": "expected/pass1.out",
+    "cmd": "pass"
+   },
+   {
+    "id": "pass2",
+    "input": "visible/pass2.txt",
+    "hidden": false,
+    "check": "exact",
+    "expected": "expected/pass2.out",
+    "cmd": "pass"
+   }
+  ],
+  "full": [
+   {
+    "id": "part12",
+    "input": "visible/part12.txt",
+    "hidden": false,
+    "check": "cut_bound",
+    "expected": "expected/part12.json",
+    "cmd": "part"
+   },
+   {
+    "id": "part40",
+    "input": "visible/part40.txt",
+    "hidden": false,
+    "check": "cut_bound",
+    "expected": "expected/part40.json",
+    "cmd": "part"
+   },
+   {
+    "id": "part12_draw",
+    "input": "visible/part12.txt",
+    "hidden": false,
+    "check": "draw"
+   }
+  ]
+ }
+}
