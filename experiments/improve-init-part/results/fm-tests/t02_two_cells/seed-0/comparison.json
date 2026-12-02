@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t02_two_cells.txt",
+  "seed": 0,
+  "cells": 2,
+  "nets": 1,
+  "pins": 2,
+  "methods": {
+    "improve-init-part": {
+      "cut_nets": 0,
+      "seconds": 0.5505143290029082,
+      "part_sizes": [
+        0,
+        2
+      ],
+      "partition_file": "improve-init-part.out"
+    },
+    "fm": {
+      "cut_nets": 0,
+      "seconds": 0.0001774039992596954,
+      "part_sizes": [
+        0,
+        2
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

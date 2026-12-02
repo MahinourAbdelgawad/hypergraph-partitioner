@@ -17,7 +17,10 @@ from modules.parser import parse_netlist, parse_partition
 from run import run_part
 
 
-EXPERIMENTS = {"kl": EXPERIMENTS_DIR / "kernighan-lin" / "kernighan_lin.py"}
+EXPERIMENTS = {
+    "kl": EXPERIMENTS_DIR / "kernighan-lin" / "kernighan_lin.py",
+    "improve-init-part": EXPERIMENTS_DIR / "improve-init-part" / "improved_start.py",
+}
 SUITES = {
     "visible": "option3_fm/tests/fm/visible",
     "fm-tests": "tests/fm_tests/fm_tests",
@@ -64,8 +67,13 @@ def run_comparison(experiment, solve, input_path, results_dir, seed):
     netlist = parse_netlist(input_path)
     n = len(netlist.cell_names)
     initial_side = [0] * (n // 2) + [1] * (n - n // 2)
-    random.Random(seed).shuffle(initial_side)
-    alternative_output = format_partition(netlist, solve(netlist, initial_side))
+    rng = random.Random(seed)
+    rng.shuffle(initial_side)
+    if experiment == "improve-init-part":
+        side = solve(netlist, initial_side, rng=rng)
+    else:
+        side = solve(netlist, initial_side)
+    alternative_output = format_partition(netlist, side)
     alternative_seconds = perf_counter() - start
 
     random.seed(seed)

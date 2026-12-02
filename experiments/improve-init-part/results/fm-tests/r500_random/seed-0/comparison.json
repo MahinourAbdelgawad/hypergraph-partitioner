@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/r500_random.txt",
+  "seed": 0,
+  "cells": 500,
+  "nets": 650,
+  "pins": 1948,
+  "methods": {
+    "improve-init-part": {
+      "cut_nets": 198,
+      "seconds": 0.8276943700002448,
+      "part_sizes": [
+        200,
+        300
+      ],
+      "partition_file": "improve-init-part.out"
+    },
+    "fm": {
+      "cut_nets": 184,
+      "seconds": 1.4327141479989223,
+      "part_sizes": [
+        300,
+        200
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

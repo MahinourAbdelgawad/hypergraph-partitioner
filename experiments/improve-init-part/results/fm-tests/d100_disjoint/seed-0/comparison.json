@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d100_disjoint.txt",
+  "seed": 0,
+  "cells": 100,
+  "nets": 240,
+  "pins": 638,
+  "methods": {
+    "improve-init-part": {
+      "cut_nets": 0,
+      "seconds": 0.5709273410029709,
+      "part_sizes": [
+        50,
+        50
+      ],
+      "partition_file": "improve-init-part.out"
+    },
+    "fm": {
+      "cut_nets": 0,
+      "seconds": 0.004290188000595663,
+      "part_sizes": [
+        40,
+        60
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

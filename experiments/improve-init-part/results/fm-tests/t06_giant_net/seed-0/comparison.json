@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t06_giant_net.txt",
+  "seed": 0,
+  "cells": 12,
+  "nets": 1,
+  "pins": 12,
+  "methods": {
+    "improve-init-part": {
+      "cut_nets": 1,
+      "seconds": 0.48149976700005936,
+      "part_sizes": [
+        6,
+        6
+      ],
+      "partition_file": "improve-init-part.out"
+    },
+    "fm": {
+      "cut_nets": 1,
+      "seconds": 0.0032031480004661717,
+      "part_sizes": [
+        6,
+        6
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

@@ -2,15 +2,13 @@
 
 import argparse
 from collections import Counter, defaultdict
-import csv
-import json
 from pathlib import Path
 from statistics import median
 
-import matplotlib
+import sys
 
-matplotlib.use("Agg")
-from matplotlib import pyplot as plt
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from report_assets import load_rows, save_figures_and_tables, winner
 
 
 EXPERIMENT_DIR = Path(__file__).resolve().parent
@@ -18,109 +16,11 @@ RESULTS = EXPERIMENT_DIR / "results"
 METHODS = {"kl": ("Kernighan–Lin", "#a14a18"), "fm": ("Fiduccia–Mattheyses", "#135eab")}
 
 
-def load_rows():
-    rows = []
-    for path in RESULTS.glob("*/*/*/comparison.json"):
-        data = json.loads(path.read_text())
-        rows.append({
-            "batch": path.parents[2].name,
-            "case": Path(data["input"]).stem,
-            "seed": data["seed"],
-            "cells": data["cells"],
-            "nets": data["nets"],
-            "pins": data["pins"],
-            **data["methods"],
-        })
-    return sorted(rows, key=lambda row: (row["cells"], row["case"], row["seed"], row["batch"]))
-
-
-def winner(row, metric):
-    kl, fm = (row[method][metric] for method in METHODS)
-    if kl == fm:
-        return "Tie"
-    return "KL" if kl < fm else "FM"
-
-
-def size_groups(rows):
-    groups = defaultdict(list)
-    for row in rows:
-        groups[row["cells"]].append(row)
-    return sorted(groups.items())
-
-
-def save_plot(rows, path, metric, title, unit, scale=1):
-    fig, ax = plt.subplots(figsize=(8, 4.5), layout="constrained")
-    for (method, (label, color)), marker in zip(METHODS.items(), ("o", "s")):
-        ax.scatter([row["cells"] for row in rows],
-                   [row[method][metric] * scale for row in rows],
-                   label=label, color=color, marker=marker, alpha=.7)
-    ax.set(title=title, xlabel="Input size (cells, log scale)", ylabel=unit, xscale="log")
-    if metric == "seconds":
-        ax.set_yscale("log")
-    if len(size_groups(rows)) <= 8:
-        sizes = [size for size, _ in size_groups(rows)]
-        ax.set_xticks(sizes, labels=[str(size) for size in sizes])
-        ax.tick_params(axis="x", which="minor", labelbottom=False)
-    ax.grid(alpha=.25)
-    ax.legend(title="Each marker is one case and seed")
-    fig.savefig(path, dpi=180)
-    plt.close(fig)
-
-
-def table_figure(headers, values, title, width):
-    fig, ax = plt.subplots(figsize=(width, max(2, .32 * len(values) + 1.1)))
-    ax.set_axis_off()
-    ax.set_title(title, loc="left", weight="bold")
-    table = ax.table(cellText=values, colLabels=headers, loc="center", cellLoc="center")
-    table.auto_set_font_size(False)
-    table.set_fontsize(8)
-    table.auto_set_column_width(list(range(len(headers))))
-    table.scale(1, 1.35)
-    for (row, _), cell in table.get_celld().items():
-        cell.set_edgecolor("#d3dce3")
-        cell.set_facecolor("#dee8f1" if row == 0 else ("#f4f7f9" if row % 2 else "white"))
-    return fig
-
-
-def save_tables(rows, directory):
-    groups = size_groups(rows)
-    size_values = [
-        (size, len(group),
-         *(f"{median(row[method]['cut_nets'] for row in group):g}" for method in METHODS),
-         *(f"{1000 * median(row[method]['seconds'] for row in group):.4g}" for method in METHODS))
-        for size, group in groups
-    ]
-    fig = table_figure(
-        ("Cells", "Runs", "KL median cut", "FM median cut", "KL median ms", "FM median ms"),
-        size_values, "Median cut and runtime by input size", 9,
-    )
-    fig.savefig(directory / "size_table.png", dpi=180, bbox_inches="tight")
-    plt.close(fig)
-
-    headers = ("Case", "Batch", "Seed", "Cells", "Nets", "Pins", "KL cut", "FM cut",
-               "Cut winner", "KL ms", "FM ms", "Faster", "KL sizes", "FM sizes")
-    values = [
-        (row["case"], row["batch"], row["seed"], row["cells"], row["nets"], row["pins"],
-         row["kl"]["cut_nets"], row["fm"]["cut_nets"], winner(row, "cut_nets"),
-         *(row[method]["seconds"] * 1000 for method in METHODS),
-         winner(row, "seconds"),
-         *(" / ".join(map(str, row[method]["part_sizes"])) for method in METHODS))
-        for row in rows
-    ]
-    with (directory / "case_table.csv").open("w", newline="", encoding="utf-8") as output:
-        writer = csv.writer(output)
-        writer.writerow(headers)
-        writer.writerows(values)
-
-
 def write_report(rows, directory):
-    directory.mkdir(parents=True, exist_ok=True)
-    save_plot(rows, directory / "quality.png", "cut_nets", "Hypergraph cut by input size", "Cut nets (count)")
-    save_plot(rows, directory / "runtime.png", "seconds", "Runtime by input size", "Elapsed time (ms, log scale)", 1000)
-    save_tables(rows, directory)
+    save_figures_and_tables(rows, directory, METHODS, "kl", "KL")
 
-    cuts = Counter(winner(row, "cut_nets") for row in rows)
-    times = Counter(winner(row, "seconds") for row in rows)
+    cuts = Counter(winner(row, "cut_nets", "kl", "KL") for row in rows)
+    times = Counter(winner(row, "seconds", "kl", "KL") for row in rows)
     gap = median(row["kl"]["cut_nets"] - row["fm"]["cut_nets"] for row in rows)
     ratio = median(row["fm"]["seconds"] / row["kl"]["seconds"] for row in rows)
     minimum, maximum = rows[0]["cells"], rows[-1]["cells"]
@@ -130,8 +30,8 @@ def write_report(rows, directory):
         by_batch[row["batch"]].append(row)
     batch_lines = []
     for batch, cases in sorted(by_batch.items()):
-        quality = Counter(winner(row, "cut_nets") for row in cases)
-        runtime = Counter(winner(row, "seconds") for row in cases)
+        quality = Counter(winner(row, "cut_nets", "kl", "KL") for row in cases)
+        runtime = Counter(winner(row, "seconds", "kl", "KL") for row in cases)
         batch_lines.append(
             f"- **{batch}** ({len(cases)} comparisons). FM had the lower cut in {quality['FM']}, "
             f"KL in {quality['KL']}, with {quality['Tie']} ties. FM was faster in "
@@ -191,7 +91,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=EXPERIMENT_DIR / "kl_fm_report")
     args = parser.parse_args()
-    rows = load_rows()
+    rows = load_rows(RESULTS)
     if not rows:
         parser.error(f"no saved comparisons found under {RESULTS}")
 

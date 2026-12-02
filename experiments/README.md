@@ -52,3 +52,32 @@ CSV. Regenerate after each batch to include the new results.
 ## 2. KaHyPar (Karlsruhe Hypergraph Partitioning)
 
 ## 3. A Method of Improving Initial Partition
+
+### Running the improved initial partition experiment
+
+Install its dependencies in the project environment once:
+
+```bash
+python -m pip install numpy scipy 'scikit-learn>=1.2'
+```
+
+Run from the repository root:
+
+```bash
+python experiments/run_experiment.py improve-init-part --visible --seed 0
+python experiments/run_experiment.py improve-init-part --fm-tests
+python experiments/run_experiment.py improve-init-part --hidden-style
+```
+
+The same command accepts explicit input files, `--fm-tests`, or `--hidden-style`.
+Results and the per-seed CSV go under `experiments/improve-init-part/results/<batch>/`.
+
+The experiment samples 50 balanced starts, previews five legal FM moves from
+each, and embeds their pairwise Hamming distances in two dimensions using
+t-SNE. Ward hierarchical clustering selects five groups by default. The
+original start whose preview is closest to each group's center gets a full FM
+run. Identical previews across the entire pool yield a single representative.
+The experiment returns the lowest cut found. Five clusters and the centroid
+selection rule are implementation choices. Runtime includes previewing,
+embedding, clustering, and FM refinement. The baseline uses the existing FM
+pipeline, including its supplied-start behavior on inputs with `.init`.
