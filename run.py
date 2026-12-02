@@ -11,16 +11,17 @@ def format_output(fm):
     return "CUT %d\nPART0 %s\nPART1 %s\n" % (fm.cutset, " ".join(part0), " ".join(part1))
 
 
-def setup_fm(path):
+def setup_fm(path, use_init = True):
     netlist = parse_netlist(path)
 
-    if netlist.init_part0 is None:
-        sys.exit("no .init line in " + path)
+    # if netlist.init_part0 is None:
+    #     sys.exit("no .init line in " + path)
 
-    part = [0 if c in netlist.init_part0 else 1 for c in range(len(netlist.cell_names))]
+    # part = [0 if c in netlist.init_part0 else 1 for c in range(len(netlist.cell_names))]
 
     fm = FM(netlist)
-    fm.set_partition(part)
+    # fm.set_partition(part)
+    fm.set_partition(netlist, use_init)
 
     return fm
 

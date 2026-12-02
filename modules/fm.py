@@ -1,8 +1,7 @@
 
-#TODO!!!!! CHOOSE INITIAL PARTITION FOR CASES WHERE THERE ISNT ONE!!!
-
 import math
 import heapq
+import random
 
 class GainBuckets:
     def __init__(self, pmax):
@@ -104,11 +103,30 @@ class FM:
         self.locked_cells = [] 
         self.buckets = None 
 
-        
+        self.has_initial_partition = False
 
-    def set_partition(self, parts):
-        #parts is a list of which part eachcell is on
-        self.cell_parts = list(parts)
+
+    def initial_partitioning(self):
+        part0_size = self.n // 2 #equally divide, with part0 getting 1 more if odd
+        parts = [0] * part0_size + [1] * (self.n - part0_size) # part 1 has n - part0 cells
+
+        random.shuffle(parts) #randomly shuffle which part each cell goes to
+        return parts 
+
+        
+    def set_partition(self, netlist, use_init = True):
+        # #parts is a list of which part eachcell is on
+        # self.cell_parts = list(parts)
+
+        self.has_initial_partition = use_init and netlist.init_part0 is not None 
+
+        if self.has_initial_partition:
+            self.cell_parts = [0 if c in netlist.init_part0 else 1 for c in range(self.n)]
+
+        else:
+            self.cell_parts = self.initial_partitioning()
+
+
         self.locked_cells = [False] * self.n #TODO: handle if there r locked cells fromt he start
 
         self.part_counts = [0, 0]
