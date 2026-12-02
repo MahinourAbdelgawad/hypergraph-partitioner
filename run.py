@@ -2,7 +2,7 @@
 from modules.draw import draw_svg
 from modules.fm import FM
 from modules.parser import parse_netlist, parse_partition
-
+import random
 import sys 
 
 
@@ -34,6 +34,7 @@ def run_pass(path):
 
 
 def run_part(path, starts=10):
+    random.seed(26)
     fm = setup_fm(path)
 
     best_cut = fm.cutset
