@@ -1,0 +1,13 @@
+case:    t03_three_cells
+status:  PASS
+detail:  PASS
+time:    0.01s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t03_three_cells.txt
+
+===== STDOUT =====
+CUT 1
+PART0 c1
+PART1 c0 c2
+
+===== STDERR =====
+

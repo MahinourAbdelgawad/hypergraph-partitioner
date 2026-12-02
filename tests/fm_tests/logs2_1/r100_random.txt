@@ -1,0 +1,13 @@
+case:    r100_random
+status:  PASS
+detail:  PASS (legal; no bound, compare to your best)
+time:    0.03s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/r100_random.txt
+
+===== STDOUT =====
+CUT 38
+PART0 x00e4 x060b x0c24 x0c5e x0e41 x16fd x2063 x2291 x2d4a x351d x3cea x3f77 x3f8c x4e38 x5a1d x5dec x6074 x69ac x6c9c x763f x76cd x7c06 x8014 x934c x9378 x9527 x9ab5 x9b46 x9d19 x9d44 xa217 xa2eb xaa34 xab75 xae9b xbd3e xbe48 xc3c5 xc845 xcd12 xcd23 xcd37 xd41a xd922 xda7f xdcfe xde06 xdfc5 xe00d xe25b xe2a3 xe3a9 xe7ef xe9d4 xeed8 xef41 xf352 xfc1b xfde7 xffb0
+PART1 x011a x07ed x0bd0 x11bf x1211 x1783 x1892 x1900 x1c37 x1c90 x1f84 x24fd x2b3d x379d x4342 x61d7 x647a x6692 x6971 x6ef0 x7e40 x845f x8c3c x93ab x94d8 x9beb x9d48 xa025 xa0ba xa3d0 xa48b xa768 xbb75 xcb1b xcd52 xe446 xe4fd xef0c xef86 xfd4e
+
+===== STDERR =====
+

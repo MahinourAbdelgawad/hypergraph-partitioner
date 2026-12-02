@@ -1,0 +1,13 @@
+case:    r200_heavy
+status:  PASS
+detail:  PASS (legal; no bound, compare to your best)
+time:    0.06s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/r200_heavy.txt
+
+===== STDOUT =====
+CUT 60
+PART0 B125 B132 B139 B160 B167 B174 B181 B188 B195 B20 B27 B41 B48 B6 B62 B76 B90 B97 U0 U112 U126 U133 U14 U140 U154 U161 U175 U182 U189 U196 U21 U35 U42 U7 U70 U77 U84 U91 U98 Z115 Z129 Z136 Z143 Z150 Z157 Z178 Z31 Z38 Z45 Z66 Z80 Z87 _g103 _g110 _g124 _g131 _g138 _g145 _g152 _g159 _g173 _g187 _g194 _g26 _g33 _g40 _g5 _g61 _g68 _g75 _g89 a_100 a_114 a_121 a_128 a_156 a_16 a_163 a_177 a_184 a_198 a_2 a_23 a_37 a_44 a_51 a_58 a_65 a_72 a_86 a_9 cell102 cell123 cell130 cell165 cell172 cell18 cell186 cell4 cell46 cell53 cell60 cell74 cell88 cell95 u113 u127 u155 u169 u176 u190 u36 u43 u71 u78 u8 u85 u99
+PART1 B104 B111 B118 B13 B146 B153 B34 B55 B69 B83 U105 U119 U147 U168 U28 U49 U56 U63 Z10 Z101 Z108 Z122 Z164 Z17 Z171 Z185 Z192 Z199 Z24 Z3 Z52 Z59 Z73 Z94 _g117 _g12 _g166 _g180 _g19 _g47 _g54 _g82 _g96 a_107 a_135 a_142 a_149 a_170 a_191 a_30 a_79 a_93 cell109 cell11 cell116 cell137 cell144 cell151 cell158 cell179 cell193 cell25 cell32 cell39 cell67 cell81 u1 u106 u120 u134 u141 u148 u15 u162 u183 u197 u22 u29 u50 u57 u64 u92
+
+===== STDERR =====
+

@@ -1,0 +1,13 @@
+case:    h55_balanced
+status:  PASS
+detail:  PASS
+time:    0.03s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/h55_balanced.txt
+
+===== STDOUT =====
+CUT 5
+PART0 x0372 x062a x0f5c x1376 x1548 x26e4 x2f78 x3220 x36c1 x387e x49e5 x5055 x5923 x5dcd x7013 x7fbf x86a3 x8b3b x8c36 x9efa xbbb3 xc4a3 xd205 xd32c xdb48 xdda5 xe947
+PART1 x0219 x0faa x14bf x1d4b x2647 x2d90 x3c52 x46bc x4ac6 x4b9e x6671 x68c3 x89e7 x91b9 x9837 x9dff xa5e6 xafa0 xb107 xb691 xc1b4 xcbd8 xdd55 xdfc1 xe435 xeaa8 xec12 xf53c
+
+===== STDERR =====
+

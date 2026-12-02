@@ -107,6 +107,8 @@ def main():
     ap.add_argument("--log", default="fm_logs", help="folder for per-case logs (default fm_logs)")
     a = ap.parse_args()
     os.makedirs(a.log, exist_ok=True)
+
+    t_start = time.time()
     sys.stdout = Tee(sys.stdout, open(os.path.join(a.log, "summary.log"), "w"))
 
     def save(name, path, status, detail, dt, stdout="", stderr=""):
@@ -183,6 +185,7 @@ def main():
             finally:
                 os.unlink(f.name)
     print("\n%d/%d cases pass (legal and within tolerance)" % (ok_cnt, len(names)))
+    print("total runtime: %.1fs" % (time.time() - t_start))
     bad = [n for n, g in results if not g]
     if bad:
         print("failing:", " ".join(bad))
