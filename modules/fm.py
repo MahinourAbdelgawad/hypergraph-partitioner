@@ -114,11 +114,11 @@ class FM:
         return parts 
 
         
-    def set_partition(self, netlist):
+    def set_partition(self, netlist, use_init = True):
         # #parts is a list of which part eachcell is on
         # self.cell_parts = list(parts)
 
-        self.has_initial_partition = netlist.init_part0 is not None 
+        self.has_initial_partition = use_init and netlist.init_part0 is not None 
 
         if self.has_initial_partition:
             self.cell_parts = [0 if c in netlist.init_part0 else 1 for c in range(self.n)]
