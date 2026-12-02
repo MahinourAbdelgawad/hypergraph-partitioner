@@ -1,0 +1,67 @@
+# format stress: comments, blank lines, tabs, odd spacing
+
+.cells 1 9 7 10 12 5 13 3 6 2 15 4 14 11 16 8
+  .net	n26   16	7	4	5   # net 26
+  .net	n20   10	15	16	11	6   # net 20
+  .net	n13   8	3	13	9	7	12   # net 13
+  .net	n10   8	7	16	3	4   # net 10
+  .net	n39   14	4	10	11   # net 39
+
+  .net	n19   15	9	11	5	3	8   # net 19
+  .net	n25   13	6	1	14	8   # net 25
+  .net	n24   7	5	15   # net 24
+
+  .net	n21   13	7	11	1	2	10   # net 21
+
+  .net	n4   6	2	13   # net 4
+  .net	n8   4	3	6	12	5	16   # net 8
+  .net	n5   1	11	12   # net 5
+  .net	n44   1	15	14   # net 44
+  .net	n18   4	7	11	3	6   # net 18
+
+  .net	n41   6	3	12	13   # net 41
+  .net	n27   5	7	1	2   # net 27
+
+  .net	n32   12	6	8   # net 32
+  .net	n17   7	3	10	8	11	5   # net 17
+  .net	n22   2	8	5   # net 22
+  .net	n31   10	6	5   # net 31
+  .net	n40   11	7	4   # net 40
+  .net	n16   12	8	1   # net 16
+  .net	n37   14	8	10   # net 37
+  .net	n45   2	4	16	7   # net 45
+
+  .net	n0   15	12	6	13   # net 0
+
+  .net	n38   6	1	11	15   # net 38
+  .net	n46   8	10	3	9   # net 46
+  .net	n23   9	5	8	1   # net 23
+  .net	n11   2	5	12	4   # net 11
+  .net	n30   14	3	7	15   # net 30
+
+  .net	n1   11	6	9	16   # net 1
+  .net	n36   16	7	5	3   # net 36
+
+  .net	n42   15	1	2	4	14	5   # net 42
+
+  .net	n6   10	9	14	15	7	12   # net 6
+
+  .net	n2   5	12	10	16	13	6   # net 2
+  .net	n43   14	10	1	11	13   # net 43
+  .net	n9   11	1	7	2	4	8   # net 9
+
+  .net	n33   15	4	8	7   # net 33
+
+  .net	n12   1	7	5   # net 12
+
+  .net	n35   1	7	14	2   # net 35
+  .net	n29   15	9	5   # net 29
+  .net	n34   4	9	15	3	14	6   # net 34
+  .net	n7   8	6	7	2	3   # net 7
+  .net	n15   5	7	6   # net 15
+
+  .net	n47   5	11	10	8	4	7   # net 47
+  .net	n28   9	7	11	10   # net 28
+  .net	n3   3	9	7	16	13	5   # net 3
+
+  .net	n14   5	14	15	7   # net 14

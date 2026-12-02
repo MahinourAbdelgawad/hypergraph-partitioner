@@ -12,3 +12,5 @@ allowed = bound + max(1, floor(0.15*bound)). The instructor's reference may be l
 than these proxies on planted cases, so also compare to your own multi-start best.
 
  python check_fm.py --sub ../../ --timeout 120 --log logs2
+
+ python check_fm.py --sub ../../ --tests hidden_style --log logs_guess_hidden

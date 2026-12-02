@@ -1,0 +1,626 @@
+{
+  "m16_bridge_0": {
+    "allowed": 1,
+    "bound": 0,
+    "kind": "brute",
+    "n": 16,
+    "nets": 12,
+    "note": "Two clusters joined by 0 six-pin nets"
+  },
+  "m16_bridge_1": {
+    "allowed": 2,
+    "bound": 1,
+    "kind": "brute",
+    "n": 16,
+    "nets": 13,
+    "note": "Two clusters joined by 1 six-pin nets"
+  },
+  "m16_bridge_2": {
+    "allowed": 3,
+    "bound": 2,
+    "kind": "brute",
+    "n": 16,
+    "nets": 14,
+    "note": "Two clusters joined by 2 six-pin nets"
+  },
+  "m16_bridge_3": {
+    "allowed": 4,
+    "bound": 3,
+    "kind": "brute",
+    "n": 16,
+    "nets": 15,
+    "note": "Two clusters joined by 3 six-pin nets"
+  },
+  "m16_bridge_4": {
+    "allowed": 5,
+    "bound": 4,
+    "kind": "brute",
+    "n": 16,
+    "nets": 16,
+    "note": "Two clusters joined by 4 six-pin nets"
+  },
+  "m16_bridge_5": {
+    "allowed": 6,
+    "bound": 5,
+    "kind": "brute",
+    "n": 16,
+    "nets": 17,
+    "note": "Two clusters joined by 5 six-pin nets"
+  },
+  "m16_random_12_0": {
+    "allowed": 7,
+    "bound": 6,
+    "kind": "brute",
+    "n": 16,
+    "nets": 12,
+    "note": "12 random multi-pin nets"
+  },
+  "m16_random_12_1": {
+    "allowed": 7,
+    "bound": 6,
+    "kind": "brute",
+    "n": 16,
+    "nets": 12,
+    "note": "12 random multi-pin nets"
+  },
+  "m16_random_12_2": {
+    "allowed": 6,
+    "bound": 5,
+    "kind": "brute",
+    "n": 16,
+    "nets": 12,
+    "note": "12 random multi-pin nets"
+  },
+  "m16_random_12_3": {
+    "allowed": 7,
+    "bound": 6,
+    "kind": "brute",
+    "n": 16,
+    "nets": 12,
+    "note": "12 random multi-pin nets"
+  },
+  "m16_random_12_4": {
+    "allowed": 6,
+    "bound": 5,
+    "kind": "brute",
+    "n": 16,
+    "nets": 12,
+    "note": "12 random multi-pin nets"
+  },
+  "m16_random_12_5": {
+    "allowed": 7,
+    "bound": 6,
+    "kind": "brute",
+    "n": 16,
+    "nets": 12,
+    "note": "12 random multi-pin nets"
+  },
+  "m16_random_24_0": {
+    "allowed": 16,
+    "bound": 14,
+    "kind": "brute",
+    "n": 16,
+    "nets": 24,
+    "note": "24 random multi-pin nets"
+  },
+  "m16_random_24_1": {
+    "allowed": 16,
+    "bound": 14,
+    "kind": "brute",
+    "n": 16,
+    "nets": 24,
+    "note": "24 random multi-pin nets"
+  },
+  "m16_random_24_2": {
+    "allowed": 18,
+    "bound": 16,
+    "kind": "brute",
+    "n": 16,
+    "nets": 24,
+    "note": "24 random multi-pin nets"
+  },
+  "m16_random_24_3": {
+    "allowed": 17,
+    "bound": 15,
+    "kind": "brute",
+    "n": 16,
+    "nets": 24,
+    "note": "24 random multi-pin nets"
+  },
+  "m16_random_24_4": {
+    "allowed": 16,
+    "bound": 14,
+    "kind": "brute",
+    "n": 16,
+    "nets": 24,
+    "note": "24 random multi-pin nets"
+  },
+  "m16_random_24_5": {
+    "allowed": 14,
+    "bound": 13,
+    "kind": "brute",
+    "n": 16,
+    "nets": 24,
+    "note": "24 random multi-pin nets"
+  },
+  "m16_random_48_0": {
+    "allowed": 37,
+    "bound": 33,
+    "kind": "brute",
+    "n": 16,
+    "nets": 48,
+    "note": "48 random multi-pin nets"
+  },
+  "m16_random_48_1": {
+    "allowed": 37,
+    "bound": 33,
+    "kind": "brute",
+    "n": 16,
+    "nets": 48,
+    "note": "48 random multi-pin nets"
+  },
+  "m16_random_48_2": {
+    "allowed": 40,
+    "bound": 35,
+    "kind": "brute",
+    "n": 16,
+    "nets": 48,
+    "note": "48 random multi-pin nets"
+  },
+  "m16_random_48_3": {
+    "allowed": 36,
+    "bound": 32,
+    "kind": "brute",
+    "n": 16,
+    "nets": 48,
+    "note": "48 random multi-pin nets"
+  },
+  "m16_random_48_4": {
+    "allowed": 39,
+    "bound": 34,
+    "kind": "brute",
+    "n": 16,
+    "nets": 48,
+    "note": "48 random multi-pin nets"
+  },
+  "m16_random_48_5": {
+    "allowed": 40,
+    "bound": 35,
+    "kind": "brute",
+    "n": 16,
+    "nets": 48,
+    "note": "48 random multi-pin nets"
+  },
+  "m200_eight_bridges100_0": {
+    "allowed": 54,
+    "bound": 47,
+    "kind": "planted",
+    "n": 200,
+    "nets": 492,
+    "note": "Six-pin maximum, cluster sizes [25, 25, 25, 25, 25, 25, 25, 25], 100 bridge nets"
+  },
+  "m200_eight_bridges100_1": {
+    "allowed": 55,
+    "bound": 48,
+    "kind": "planted",
+    "n": 200,
+    "nets": 596,
+    "note": "Six-pin maximum, cluster sizes [25, 25, 25, 25, 25, 25, 25, 25], 100 bridge nets"
+  },
+  "m200_eight_bridges16_0": {
+    "allowed": 5,
+    "bound": 4,
+    "kind": "planted",
+    "n": 200,
+    "nets": 408,
+    "note": "Six-pin maximum, cluster sizes [25, 25, 25, 25, 25, 25, 25, 25], 16 bridge nets"
+  },
+  "m200_eight_bridges16_1": {
+    "allowed": 6,
+    "bound": 5,
+    "kind": "planted",
+    "n": 200,
+    "nets": 512,
+    "note": "Six-pin maximum, cluster sizes [25, 25, 25, 25, 25, 25, 25, 25], 16 bridge nets"
+  },
+  "m200_eight_bridges50_0": {
+    "allowed": 21,
+    "bound": 19,
+    "kind": "planted",
+    "n": 200,
+    "nets": 442,
+    "note": "Six-pin maximum, cluster sizes [25, 25, 25, 25, 25, 25, 25, 25], 50 bridge nets"
+  },
+  "m200_eight_bridges50_1": {
+    "allowed": 21,
+    "bound": 19,
+    "kind": "planted",
+    "n": 200,
+    "nets": 546,
+    "note": "Six-pin maximum, cluster sizes [25, 25, 25, 25, 25, 25, 25, 25], 50 bridge nets"
+  },
+  "m200_near_limit_bridges24_0": {
+    "allowed": 27,
+    "bound": 24,
+    "kind": "planted",
+    "n": 200,
+    "nets": 422,
+    "note": "Six-pin maximum, cluster sizes [120, 80], 24 bridge nets"
+  },
+  "m200_near_limit_bridges24_1": {
+    "allowed": 27,
+    "bound": 24,
+    "kind": "planted",
+    "n": 200,
+    "nets": 522,
+    "note": "Six-pin maximum, cluster sizes [120, 80], 24 bridge nets"
+  },
+  "m200_near_limit_bridges4_0": {
+    "allowed": 5,
+    "bound": 4,
+    "kind": "planted",
+    "n": 200,
+    "nets": 402,
+    "note": "Six-pin maximum, cluster sizes [120, 80], 4 bridge nets"
+  },
+  "m200_near_limit_bridges4_1": {
+    "allowed": 5,
+    "bound": 4,
+    "kind": "planted",
+    "n": 200,
+    "nets": 502,
+    "note": "Six-pin maximum, cluster sizes [120, 80], 4 bridge nets"
+  },
+  "m200_near_limit_bridges80_0": {
+    "allowed": 92,
+    "bound": 80,
+    "kind": "planted",
+    "n": 200,
+    "nets": 478,
+    "note": "Six-pin maximum, cluster sizes [120, 80], 80 bridge nets"
+  },
+  "m200_near_limit_bridges80_1": {
+    "allowed": 92,
+    "bound": 80,
+    "kind": "planted",
+    "n": 200,
+    "nets": 578,
+    "note": "Six-pin maximum, cluster sizes [120, 80], 80 bridge nets"
+  },
+  "m200_pair_bridges12_0": {
+    "allowed": 13,
+    "bound": 12,
+    "kind": "planted",
+    "n": 200,
+    "nets": 410,
+    "note": "Six-pin maximum, cluster sizes [100, 100], 12 bridge nets"
+  },
+  "m200_pair_bridges12_1": {
+    "allowed": 13,
+    "bound": 12,
+    "kind": "planted",
+    "n": 200,
+    "nets": 510,
+    "note": "Six-pin maximum, cluster sizes [100, 100], 12 bridge nets"
+  },
+  "m200_pair_bridges1_0": {
+    "allowed": 2,
+    "bound": 1,
+    "kind": "planted",
+    "n": 200,
+    "nets": 399,
+    "note": "Six-pin maximum, cluster sizes [100, 100], 1 bridge nets"
+  },
+  "m200_pair_bridges1_1": {
+    "allowed": 2,
+    "bound": 1,
+    "kind": "planted",
+    "n": 200,
+    "nets": 499,
+    "note": "Six-pin maximum, cluster sizes [100, 100], 1 bridge nets"
+  },
+  "m200_pair_bridges60_0": {
+    "allowed": 69,
+    "bound": 60,
+    "kind": "planted",
+    "n": 200,
+    "nets": 458,
+    "note": "Six-pin maximum, cluster sizes [100, 100], 60 bridge nets"
+  },
+  "m200_pair_bridges60_1": {
+    "allowed": 69,
+    "bound": 60,
+    "kind": "planted",
+    "n": 200,
+    "nets": 558,
+    "note": "Six-pin maximum, cluster sizes [100, 100], 60 bridge nets"
+  },
+  "m200_skew_bridges24_0": {
+    "allowed": 65,
+    "bound": 57,
+    "kind": "repair",
+    "n": 200,
+    "nets": 422,
+    "note": "Six-pin maximum, cluster sizes [135, 65], 24 bridge nets"
+  },
+  "m200_skew_bridges24_1": {
+    "allowed": 82,
+    "bound": 72,
+    "kind": "repair",
+    "n": 200,
+    "nets": 522,
+    "note": "Six-pin maximum, cluster sizes [135, 65], 24 bridge nets"
+  },
+  "m200_skew_bridges4_0": {
+    "allowed": 42,
+    "bound": 37,
+    "kind": "repair",
+    "n": 200,
+    "nets": 402,
+    "note": "Six-pin maximum, cluster sizes [135, 65], 4 bridge nets"
+  },
+  "m200_skew_bridges4_1": {
+    "allowed": 67,
+    "bound": 59,
+    "kind": "repair",
+    "n": 200,
+    "nets": 502,
+    "note": "Six-pin maximum, cluster sizes [135, 65], 4 bridge nets"
+  },
+  "m200_skew_bridges80_0": {
+    "allowed": 119,
+    "bound": 104,
+    "kind": "repair",
+    "n": 200,
+    "nets": 478,
+    "note": "Six-pin maximum, cluster sizes [135, 65], 80 bridge nets"
+  },
+  "m200_skew_bridges80_1": {
+    "allowed": 136,
+    "bound": 119,
+    "kind": "repair",
+    "n": 200,
+    "nets": 578,
+    "note": "Six-pin maximum, cluster sizes [135, 65], 80 bridge nets"
+  },
+  "m200_ten_bridges100_0": {
+    "allowed": 39,
+    "bound": 34,
+    "kind": "planted",
+    "n": 200,
+    "nets": 490,
+    "note": "Six-pin maximum, cluster sizes [20, 20, 20, 20, 20, 20, 20, 20, 20, 20], 100 bridge nets"
+  },
+  "m200_ten_bridges100_1": {
+    "allowed": 41,
+    "bound": 36,
+    "kind": "planted",
+    "n": 200,
+    "nets": 590,
+    "note": "Six-pin maximum, cluster sizes [20, 20, 20, 20, 20, 20, 20, 20, 20, 20], 100 bridge nets"
+  },
+  "m200_ten_bridges16_0": {
+    "allowed": 5,
+    "bound": 4,
+    "kind": "planted",
+    "n": 200,
+    "nets": 406,
+    "note": "Six-pin maximum, cluster sizes [20, 20, 20, 20, 20, 20, 20, 20, 20, 20], 16 bridge nets"
+  },
+  "m200_ten_bridges16_1": {
+    "allowed": 4,
+    "bound": 3,
+    "kind": "planted",
+    "n": 200,
+    "nets": 506,
+    "note": "Six-pin maximum, cluster sizes [20, 20, 20, 20, 20, 20, 20, 20, 20, 20], 16 bridge nets"
+  },
+  "m200_ten_bridges50_0": {
+    "allowed": 23,
+    "bound": 20,
+    "kind": "planted",
+    "n": 200,
+    "nets": 440,
+    "note": "Six-pin maximum, cluster sizes [20, 20, 20, 20, 20, 20, 20, 20, 20, 20], 50 bridge nets"
+  },
+  "m200_ten_bridges50_1": {
+    "allowed": 20,
+    "bound": 18,
+    "kind": "planted",
+    "n": 200,
+    "nets": 540,
+    "note": "Six-pin maximum, cluster sizes [20, 20, 20, 20, 20, 20, 20, 20, 20, 20], 50 bridge nets"
+  },
+  "m200_uneven_bridges100_0": {
+    "allowed": 71,
+    "bound": 62,
+    "kind": "planted",
+    "n": 200,
+    "nets": 496,
+    "note": "Six-pin maximum, cluster sizes [63, 57, 41, 39], 100 bridge nets"
+  },
+  "m200_uneven_bridges100_1": {
+    "allowed": 67,
+    "bound": 59,
+    "kind": "planted",
+    "n": 200,
+    "nets": 596,
+    "note": "Six-pin maximum, cluster sizes [63, 57, 41, 39], 100 bridge nets"
+  },
+  "m200_uneven_bridges40_0": {
+    "allowed": 18,
+    "bound": 16,
+    "kind": "planted",
+    "n": 200,
+    "nets": 436,
+    "note": "Six-pin maximum, cluster sizes [63, 57, 41, 39], 40 bridge nets"
+  },
+  "m200_uneven_bridges40_1": {
+    "allowed": 28,
+    "bound": 25,
+    "kind": "planted",
+    "n": 200,
+    "nets": 536,
+    "note": "Six-pin maximum, cluster sizes [63, 57, 41, 39], 40 bridge nets"
+  },
+  "m200_uneven_bridges8_0": {
+    "allowed": 5,
+    "bound": 4,
+    "kind": "planted",
+    "n": 200,
+    "nets": 404,
+    "note": "Six-pin maximum, cluster sizes [63, 57, 41, 39], 8 bridge nets"
+  },
+  "m200_uneven_bridges8_1": {
+    "allowed": 5,
+    "bound": 4,
+    "kind": "planted",
+    "n": 200,
+    "nets": 504,
+    "note": "Six-pin maximum, cluster sizes [63, 57, 41, 39], 8 bridge nets"
+  },
+  "m200_unstructured_100": {
+    "allowed": 98,
+    "bound": 86,
+    "kind": "known",
+    "n": 200,
+    "nets": 300,
+    "note": "Ring with random multi-pin nets; bound from a feasible 100/100 split"
+  },
+  "m200_unstructured_300": {
+    "allowed": 317,
+    "bound": 276,
+    "kind": "known",
+    "n": 200,
+    "nets": 500,
+    "note": "Ring with random multi-pin nets; bound from a feasible 100/100 split"
+  },
+  "m200_unstructured_600": {
+    "allowed": 619,
+    "bound": 539,
+    "kind": "known",
+    "n": 200,
+    "nets": 800,
+    "note": "Ring with random multi-pin nets; bound from a feasible 100/100 split"
+  },
+  "m55_skew34_bridges10": {
+    "allowed": 14,
+    "bound": 13,
+    "kind": "repair",
+    "n": 55,
+    "nets": 146,
+    "note": "Natural split 34/21, 10 bridge nets"
+  },
+  "m55_skew34_bridges2": {
+    "allowed": 6,
+    "bound": 5,
+    "kind": "repair",
+    "n": 55,
+    "nets": 110,
+    "note": "Natural split 34/21, 2 bridge nets"
+  },
+  "m55_skew34_bridges24": {
+    "allowed": 33,
+    "bound": 29,
+    "kind": "repair",
+    "n": 55,
+    "nets": 187,
+    "note": "Natural split 34/21, 24 bridge nets"
+  },
+  "m55_skew37_bridges10": {
+    "allowed": 24,
+    "bound": 21,
+    "kind": "repair",
+    "n": 55,
+    "nets": 146,
+    "note": "Natural split 37/18, 10 bridge nets"
+  },
+  "m55_skew37_bridges2": {
+    "allowed": 10,
+    "bound": 9,
+    "kind": "repair",
+    "n": 55,
+    "nets": 110,
+    "note": "Natural split 37/18, 2 bridge nets"
+  },
+  "m55_skew37_bridges24": {
+    "allowed": 47,
+    "bound": 41,
+    "kind": "repair",
+    "n": 55,
+    "nets": 187,
+    "note": "Natural split 37/18, 24 bridge nets"
+  },
+  "m55_skew42_bridges10": {
+    "allowed": 42,
+    "bound": 37,
+    "kind": "repair",
+    "n": 55,
+    "nets": 146,
+    "note": "Natural split 42/13, 10 bridge nets"
+  },
+  "m55_skew42_bridges2": {
+    "allowed": 27,
+    "bound": 24,
+    "kind": "repair",
+    "n": 55,
+    "nets": 110,
+    "note": "Natural split 42/13, 2 bridge nets"
+  },
+  "m55_skew42_bridges24": {
+    "allowed": 70,
+    "bound": 61,
+    "kind": "repair",
+    "n": 55,
+    "nets": 187,
+    "note": "Natural split 42/13, 24 bridge nets"
+  },
+  "m55_skew47_bridges10": {
+    "allowed": 64,
+    "bound": 56,
+    "kind": "repair",
+    "n": 55,
+    "nets": 145,
+    "note": "Natural split 47/8, 10 bridge nets"
+  },
+  "m55_skew47_bridges2": {
+    "allowed": 36,
+    "bound": 32,
+    "kind": "repair",
+    "n": 55,
+    "nets": 110,
+    "note": "Natural split 47/8, 2 bridge nets"
+  },
+  "m55_skew47_bridges24": {
+    "allowed": 82,
+    "bound": 72,
+    "kind": "repair",
+    "n": 55,
+    "nets": 187,
+    "note": "Natural split 47/8, 24 bridge nets"
+  },
+  "m55_skew52_bridges10": {
+    "allowed": 71,
+    "bound": 62,
+    "kind": "repair",
+    "n": 55,
+    "nets": 145,
+    "note": "Natural split 52/3, 10 bridge nets"
+  },
+  "m55_skew52_bridges2": {
+    "allowed": 49,
+    "bound": 43,
+    "kind": "repair",
+    "n": 55,
+    "nets": 110,
+    "note": "Natural split 52/3, 2 bridge nets"
+  },
+  "m55_skew52_bridges24": {
+    "allowed": 103,
+    "bound": 90,
+    "kind": "repair",
+    "n": 55,
+    "nets": 187,
+    "note": "Natural split 52/3, 24 bridge nets"
+  }
+}
