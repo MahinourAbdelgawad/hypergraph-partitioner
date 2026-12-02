@@ -283,10 +283,12 @@ class FM:
             self.part_counts[curr] -= 1
             self.part_counts[other] += 1
 
+
+    def has_initial_partition(self):
+        return self.has_initial_partition
+
             
         
-
-
     def run_pass(self):
         # build buckets
         self.set_buckets()
