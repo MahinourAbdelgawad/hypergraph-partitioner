@@ -1,0 +1,13 @@
+case:    t06_giant_net
+status:  PASS
+detail:  PASS
+time:    0.01s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t06_giant_net.txt
+
+===== STDOUT =====
+CUT 1
+PART0 c0 c10 c3 c4 c5 c6
+PART1 c1 c11 c2 c7 c8 c9
+
+===== STDERR =====
+

@@ -1,0 +1,9 @@
+d200_hub_clusters
+k200_chain
+k200_chain_plus_hub
+k200_ring
+k2500_grid50
+s11_random_n11
+s16_random_n16
+z1000_k20
+z500_k10

@@ -1,0 +1,13 @@
+case:    s16_random_n16
+status:  FAIL
+detail:  FAIL cut 12 > allowed 11 (brute bound 10)
+time:    0.01s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/s16_random_n16.txt
+
+===== STDOUT =====
+CUT 12
+PART0 x098e x0cc0 x4ca7 x5e7d x6a57 x8f5d xed96 xf3c8 xf636 xfe7d
+PART1 x377e x854d xb121 xc145 xd8fd xeddd
+
+===== STDERR =====
+

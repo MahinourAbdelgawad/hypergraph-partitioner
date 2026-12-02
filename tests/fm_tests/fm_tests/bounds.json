@@ -1,0 +1,522 @@
+{
+ "d100_disjoint": {
+  "allowed": 1,
+  "bound": 0,
+  "kind": "planted",
+  "n": 100,
+  "nets": 240,
+  "note": "10 disconnected components -> cut 0 reachable"
+ },
+ "d100_one_bridge": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "planted",
+  "n": 100,
+  "nets": 249,
+  "note": "two halves joined by exactly 1 net"
+ },
+ "d120_many_tiny": {
+  "allowed": 18,
+  "bound": 16,
+  "kind": "planted",
+  "n": 120,
+  "nets": 220,
+  "note": "40 tiny clusters, sparse"
+ },
+ "d200_bignets": {
+  "allowed": 23,
+  "bound": 20,
+  "kind": "planted",
+  "n": 200,
+  "nets": 418,
+  "note": "intra and crossing nets up to 12 pins"
+ },
+ "d200_hub_clusters": {
+  "allowed": 67,
+  "bound": 59,
+  "kind": "planted",
+  "n": 200,
+  "nets": 640,
+  "note": "10 clusters of 20, heavy cross traffic"
+ },
+ "d210_disjoint_7": {
+  "allowed": 1,
+  "bound": 0,
+  "kind": "planted",
+  "n": 210,
+  "nets": 518,
+  "note": "7 equal disconnected components (3|4 split)"
+ },
+ "h16_planted": {
+  "allowed": 4,
+  "bound": 3,
+  "kind": "planted",
+  "n": 16,
+  "nets": 41,
+  "note": "16 cells, 2 clusters"
+ },
+ "h16_three": {
+  "allowed": 4,
+  "bound": 3,
+  "kind": "planted",
+  "n": 16,
+  "nets": 42,
+  "note": "16 cells, 3 clusters"
+ },
+ "h200_k8": {
+  "allowed": 20,
+  "bound": 18,
+  "kind": "planted",
+  "n": 200,
+  "nets": 536,
+  "note": "200 cells, 8 clusters (pick 4)"
+ },
+ "h200_noisy": {
+  "allowed": 51,
+  "bound": 45,
+  "kind": "planted",
+  "n": 200,
+  "nets": 543,
+  "note": "200 cells, many crossing nets -> harder"
+ },
+ "h200_two": {
+  "allowed": 9,
+  "bound": 8,
+  "kind": "planted",
+  "n": 200,
+  "nets": 506,
+  "note": "200 cells, nets up to 6 pins"
+ },
+ "h200_unbal": {
+  "allowed": 87,
+  "bound": 76,
+  "kind": "repair",
+  "n": 200,
+  "nets": 508,
+  "note": "200 cells, 140/60 natural split"
+ },
+ "h200_unbal_4": {
+  "allowed": 18,
+  "bound": 16,
+  "kind": "planted",
+  "n": 200,
+  "nets": 526,
+  "note": "200 cells, uneven clusters"
+ },
+ "h30_four": {
+  "allowed": 5,
+  "bound": 4,
+  "kind": "planted",
+  "n": 30,
+  "nets": 78,
+  "note": "30 cells, 4 clusters"
+ },
+ "h55_balanced": {
+  "allowed": 6,
+  "bound": 5,
+  "kind": "planted",
+  "n": 55,
+  "nets": 140,
+  "note": "55 cells, natural split is balanced"
+ },
+ "h55_unbal_3": {
+  "allowed": 16,
+  "bound": 14,
+  "kind": "repair",
+  "n": 55,
+  "nets": 142,
+  "note": "55 cells, NO whole-cluster split is balanced"
+ },
+ "h55_unbal_extreme": {
+  "allowed": 50,
+  "bound": 44,
+  "kind": "repair",
+  "n": 55,
+  "nets": 138,
+  "note": "55 cells, 48/7 natural split"
+ },
+ "h55_unbal_skew": {
+  "allowed": 29,
+  "bound": 26,
+  "kind": "repair",
+  "n": 55,
+  "nets": 139,
+  "note": "55 cells, natural 40/15 split breaks balance (range 22..33)"
+ },
+ "k1000_chain": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "known",
+  "n": 1000,
+  "nets": 999,
+  "note": "path of 2-pin nets; optimum 1"
+ },
+ "k100_chain": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "known",
+  "n": 100,
+  "nets": 99,
+  "note": "path of 2-pin nets; optimum 1"
+ },
+ "k100_grid10": {
+  "allowed": 11,
+  "bound": 10,
+  "kind": "known",
+  "n": 100,
+  "nets": 180,
+  "note": "10x10 grid of 2-pin nets; cut <= 10"
+ },
+ "k100_star_nets": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 100,
+  "nets": 109,
+  "note": "cell 0 is a hub in many 10-pin nets"
+ },
+ "k200_chain": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "known",
+  "n": 200,
+  "nets": 199,
+  "note": "path of 2-pin nets; optimum 1"
+ },
+ "k200_chain_plus_hub": {
+  "allowed": 3,
+  "bound": 2,
+  "kind": "known",
+  "n": 200,
+  "nets": 200,
+  "note": "path + one net on every cell; optimum 2"
+ },
+ "k200_ring": {
+  "allowed": 3,
+  "bound": 2,
+  "kind": "known",
+  "n": 200,
+  "nets": 200,
+  "note": "ring of 2-pin nets; optimum 2"
+ },
+ "k200_ring_hyper": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 200,
+  "nets": 200,
+  "note": "ring of overlapping 3-pin nets (no bound)"
+ },
+ "k2500_grid50": {
+  "allowed": 57,
+  "bound": 50,
+  "kind": "known",
+  "n": 2500,
+  "nets": 4900,
+  "note": "50x50 grid of 2-pin nets; cut <= 50"
+ },
+ "k400_grid20": {
+  "allowed": 23,
+  "bound": 20,
+  "kind": "known",
+  "n": 400,
+  "nets": 760,
+  "note": "20x20 grid of 2-pin nets; cut <= 20"
+ },
+ "k600_grid15x40": {
+  "allowed": 17,
+  "bound": 15,
+  "kind": "known",
+  "n": 600,
+  "nets": 1145,
+  "note": "15x40 grid of 2-pin nets; cut <= 15"
+ },
+ "r1000_random": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 1000,
+  "nets": 1200,
+  "note": "unstructured 1000 cells"
+ },
+ "r100_random": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 100,
+  "nets": 120,
+  "note": "unstructured, no known bound"
+ },
+ "r200_graph_only": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 200,
+  "nets": 300,
+  "note": "only 2-pin nets (pure graph)"
+ },
+ "r200_heavy": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 200,
+  "nets": 200,
+  "note": "10% of nets have 10..20 pins"
+ },
+ "r200_random": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 200,
+  "nets": 260,
+  "note": "unstructured, nets up to 6"
+ },
+ "r500_random": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 500,
+  "nets": 650,
+  "note": "unstructured 500 cells"
+ },
+ "s05_random_n5": {
+  "allowed": 7,
+  "bound": 6,
+  "kind": "brute",
+  "n": 5,
+  "nets": 7,
+  "note": "random small netlist, exact optimum"
+ },
+ "s06_random_n6": {
+  "allowed": 5,
+  "bound": 4,
+  "kind": "brute",
+  "n": 6,
+  "nets": 8,
+  "note": "random small netlist, exact optimum"
+ },
+ "s07_random_n7": {
+  "allowed": 5,
+  "bound": 4,
+  "kind": "brute",
+  "n": 7,
+  "nets": 9,
+  "note": "random small netlist, exact optimum"
+ },
+ "s08_random_n8": {
+  "allowed": 5,
+  "bound": 4,
+  "kind": "brute",
+  "n": 8,
+  "nets": 11,
+  "note": "random small netlist, exact optimum"
+ },
+ "s09_random_n9": {
+  "allowed": 7,
+  "bound": 6,
+  "kind": "brute",
+  "n": 9,
+  "nets": 12,
+  "note": "random small netlist, exact optimum"
+ },
+ "s10_random_n10": {
+  "allowed": 7,
+  "bound": 6,
+  "kind": "brute",
+  "n": 10,
+  "nets": 14,
+  "note": "random small netlist, exact optimum"
+ },
+ "s11_random_n11": {
+  "allowed": 7,
+  "bound": 6,
+  "kind": "brute",
+  "n": 11,
+  "nets": 15,
+  "note": "random small netlist, exact optimum"
+ },
+ "s13_random_n13": {
+  "allowed": 9,
+  "bound": 8,
+  "kind": "brute",
+  "n": 13,
+  "nets": 18,
+  "note": "random small netlist, exact optimum"
+ },
+ "s14_random_n14": {
+  "allowed": 7,
+  "bound": 6,
+  "kind": "brute",
+  "n": 14,
+  "nets": 19,
+  "note": "random small netlist, exact optimum"
+ },
+ "s15_random_n15": {
+  "allowed": 11,
+  "bound": 10,
+  "kind": "brute",
+  "n": 15,
+  "nets": 21,
+  "note": "random small netlist, exact optimum"
+ },
+ "s16_random_n16": {
+  "allowed": 11,
+  "bound": 10,
+  "kind": "brute",
+  "n": 16,
+  "nets": 22,
+  "note": "random small netlist, exact optimum"
+ },
+ "t01_one_cell": {
+  "allowed": 1,
+  "bound": 0,
+  "kind": "brute",
+  "n": 1,
+  "nets": 0,
+  "note": "n=1, no nets; range [0,1]"
+ },
+ "t02_two_cells": {
+  "allowed": 1,
+  "bound": 0,
+  "kind": "brute",
+  "n": 2,
+  "nets": 1,
+  "note": "n=2: range [0,2], all on one side is legal (cut 0)"
+ },
+ "t03_three_cells": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "brute",
+  "n": 3,
+  "nets": 2,
+  "note": "n=3 range [1,2]"
+ },
+ "t04_four_giant": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "brute",
+  "n": 4,
+  "nets": 1,
+  "note": "n=4 range [1,3], one 4-pin net -> cut 1"
+ },
+ "t05_no_nets": {
+  "allowed": 1,
+  "bound": 0,
+  "kind": "brute",
+  "n": 8,
+  "nets": 0,
+  "note": "cells only, no nets -> cut 0"
+ },
+ "t06_giant_net": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "brute",
+  "n": 12,
+  "nets": 1,
+  "note": "single net on every cell -> cut 1"
+ },
+ "t07_single_pin": {
+  "allowed": 1,
+  "bound": 0,
+  "kind": "brute",
+  "n": 10,
+  "nets": 12,
+  "note": "1-pin nets are never cut"
+ },
+ "t08_isolated": {
+  "allowed": 1,
+  "bound": 0,
+  "kind": "brute",
+  "n": 14,
+  "nets": 4,
+  "note": "cells 7..13 on no net at all"
+ },
+ "t09_two_cliques": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "brute",
+  "n": 16,
+  "nets": 57,
+  "note": "two 8-cliques + one bridge; optimum 1"
+ },
+ "t10_dup_nets": {
+  "allowed": 2,
+  "bound": 1,
+  "kind": "brute",
+  "n": 10,
+  "nets": 8,
+  "note": "duplicate parallel nets (same pins, different names) count separately"
+ },
+ "t11_hyper_vs_graph": {
+  "allowed": 4,
+  "bound": 3,
+  "kind": "brute",
+  "n": 9,
+  "nets": 6,
+  "note": "3-pin nets: graph-edge counting gives the wrong cut"
+ },
+ "t12_format_stress": {
+  "allowed": 3,
+  "bound": 2,
+  "kind": "brute",
+  "n": 12,
+  "nets": 9,
+  "note": "comments, blank lines, tabs, indented directives"
+ },
+ "z1000_k2": {
+  "allowed": 28,
+  "bound": 25,
+  "kind": "planted",
+  "n": 1000,
+  "nets": 2323,
+  "note": "1000 cells"
+ },
+ "z1000_k20": {
+  "allowed": 89,
+  "bound": 78,
+  "kind": "planted",
+  "n": 1000,
+  "nets": 2680,
+  "note": "1000 cells, 20 clusters"
+ },
+ "z2000_k4": {
+  "allowed": 88,
+  "bound": 77,
+  "kind": "planted",
+  "n": 2000,
+  "nets": 4716,
+  "note": "2000 cells"
+ },
+ "z5000_k2": {
+  "allowed": 69,
+  "bound": 60,
+  "kind": "planted",
+  "n": 5000,
+  "nets": 11058,
+  "note": "5000 cells: time stress"
+ },
+ "z5000_unbal": {
+  "allowed": null,
+  "bound": null,
+  "kind": "none",
+  "n": 5000,
+  "nets": 11038,
+  "note": "5000 cells, natural split unbalanced"
+ },
+ "z500_k10": {
+  "allowed": 35,
+  "bound": 31,
+  "kind": "planted",
+  "n": 500,
+  "nets": 1320,
+  "note": "500 cells, 10 clusters"
+ },
+ "z500_k2": {
+  "allowed": 17,
+  "bound": 15,
+  "kind": "planted",
+  "n": 500,
+  "nets": 1163,
+  "note": "500 cells"
+ }
+}

@@ -1,0 +1,23 @@
+.cells x854d x377e xeddd x5e7d xd8fd xb121 xf636 x8f5d xfe7d x6a57 x0cc0 xc145 xed96 x4ca7 x098e xf3c8
+.net n10 xb121 xfe7d x4ca7
+.net n1 xeddd xc145
+.net n7 x6a57 x4ca7
+.net n2 xeddd xb121 xc145
+.net n0 x854d xf636 xd8fd x5e7d
+.net n19 xed96 x098e x6a57
+.net n9 xb121 x5e7d xf3c8 x8f5d
+.net n21 xf3c8 x8f5d
+.net n13 xed96 x5e7d x4ca7 xeddd
+.net n12 xd8fd xf636 xb121 x854d
+.net n6 xfe7d x0cc0 xeddd xb121
+.net n11 xf636 xfe7d
+.net n18 x098e xb121 x854d xf636
+.net n8 x6a57 x8f5d xeddd
+.net n14 xb121 x4ca7 x0cc0 x854d
+.net n15 xed96 x0cc0 x5e7d
+.net n3 x5e7d xfe7d x098e xf3c8
+.net n17 x4ca7 xd8fd x854d x5e7d
+.net n16 xfe7d x6a57 xf636
+.net n20 x098e x854d xeddd
+.net n4 xed96 xf636 x6a57
+.net n5 xeddd x8f5d x854d xd8fd

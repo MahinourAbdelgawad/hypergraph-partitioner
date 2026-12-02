@@ -1,0 +1,10 @@
+.cells x0c6b xf874 x718f x4dfb xb177 x51e8 x2b92
+.net n0 x51e8 xf874
+.net n7 x2b92 x0c6b xf874 x4dfb
+.net n1 x718f xb177 x2b92 xf874
+.net n5 x51e8 x4dfb
+.net n2 xb177 x51e8
+.net n6 x718f x4dfb
+.net n4 x718f x51e8 x2b92 x0c6b
+.net n8 x0c6b x4dfb
+.net n3 xf874 x2b92

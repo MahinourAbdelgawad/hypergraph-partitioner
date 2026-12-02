@@ -1,0 +1,13 @@
+case:    d100_one_bridge
+status:  PASS
+detail:  PASS
+time:    0.02s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d100_one_bridge.txt
+
+===== STDOUT =====
+CUT 1
+PART0 c0 c11 c13 c18 c19 c21 c24 c28 c29 c32 c35 c36 c38 c39 c4 c41 c42 c44 c46 c48 c5 c50 c52 c53 c55 c56 c57 c58 c60 c62 c64 c69 c7 c70 c71 c77 c78 c80 c82 c86 c87 c88 c89 c9 c91 c94 c95 c97 c98 c99
+PART1 c1 c10 c12 c14 c15 c16 c17 c2 c20 c22 c23 c25 c26 c27 c3 c30 c31 c33 c34 c37 c40 c43 c45 c47 c49 c51 c54 c59 c6 c61 c63 c65 c66 c67 c68 c72 c73 c74 c75 c76 c79 c8 c81 c83 c84 c85 c90 c92 c93 c96
+
+===== STDERR =====
+

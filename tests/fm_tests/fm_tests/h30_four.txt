@@ -1,0 +1,79 @@
+.cells c11 c15 c1 c2 c27 c14 c16 c5 c8 c18 c12 c10 c24 c28 c17 c26 c29 c20 c4 c25 c0 c22 c3 c6 c9 c23 c19 c21 c13 c7
+.net n47 c16 c22 c6 c1
+.net n73 c19 c5
+.net n55 c0 c28
+.net n15 c14 c23 c8 c9
+.net n22 c19 c26
+.net n60 c13 c18
+.net n31 c17 c11 c19
+.net n7 c25 c24 c5 c23 c7
+.net n62 c18 c0 c28 c13 c12
+.net n59 c13 c4
+.net n9 c8 c25 c24
+.net n46 c27 c16 c1 c10
+.net n56 c0 c18
+.net n58 c12 c13
+.net n64 c20 c13 c0 c4 c12
+.net n42 c10 c27
+.net n12 c9 c8 c14 c5
+.net n4 c7 c9
+.net n63 c12 c20 c18
+.net n69 c12 c13 c18 c0
+.net n44 c1 c27 c15 c10
+.net n18 c7 c9 c25
+.net n45 c1 c16 c27 c22 c15
+.net n28 c21 c17
+.net n37 c11 c26 c3 c19
+.net n35 c19 c2
+.net n72 c4 c14 c12 c13
+.net n10 c24 c14 c8 c5 c9
+.net n5 c14 c9
+.net n33 c19 c21 c17 c2 c3
+.net n17 c25 c24 c14 c23 c8
+.net n70 c1 c4 c10 c27
+.net n76 c16 c11 c3
+.net n41 c16 c10
+.net n39 c6 c15
+.net n1 c25 c5
+.net n8 c5 c23 c24 c8
+.net n74 c1 c10 c11 c3 c2
+.net n2 c8 c25
+.net n57 c18 c12
+.net n34 c11 c26 c19 c3 c2
+.net n26 c11 c19 c21
+.net n50 c6 c22 c1 c10 c16
+.net n52 c22 c6 c1 c10
+.net n16 c24 c9 c14 c25
+.net n40 c6 c16
+.net n65 c18 c13
+.net n0 c5 c23
+.net n68 c12 c0
+.net n43 c27 c1
+.net n38 c15 c22
+.net n71 c4 c20 c22 c0 c27
+.net n11 c7 c25 c14 c5
+.net n20 c29 c3
+.net n61 c18 c4 c13 c20
+.net n25 c21 c11
+.net n24 c11 c2
+.net n36 c29 c2 c19 c3 c21
+.net n51 c6 c16 c10 c15
+.net n49 c22 c16 c27 c1
+.net n67 c20 c4 c18 c28
+.net n6 c24 c14
+.net n75 c21 c17 c20 c28 c11
+.net n66 c0 c18
+.net n53 c1 c27 c6 c10
+.net n77 c1 c3 c29 c19
+.net n27 c26 c17
+.net n14 c5 c7 c9 c14
+.net n23 c2 c26
+.net n19 c29 c17
+.net n3 c8 c7
+.net n54 c20 c28
+.net n29 c11 c2 c17
+.net n32 c21 c2
+.net n30 c19 c3
+.net n13 c9 c7 c24 c23
+.net n48 c15 c27 c22
+.net n21 c19 c3
