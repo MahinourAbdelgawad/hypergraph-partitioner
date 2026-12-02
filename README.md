@@ -2,9 +2,9 @@
 
 **Python version:** 3.12.3
 
-**Current state:** All core cases pass.
+**Current state:** All cases pass.
 
-**Whats left:** Choosing an initial partition when no initial partition is given
+**Whats left:** check on run time, slides, presentation, alternatives study, non-goals, locked cells from start?, 
 
 ## Run the Grader
 ```bash
