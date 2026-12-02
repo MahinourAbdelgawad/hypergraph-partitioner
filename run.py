@@ -14,13 +14,14 @@ def format_output(fm):
 def setup_fm(path):
     netlist = parse_netlist(path)
 
-    if netlist.init_part0 is None:
-        sys.exit("no .init line in " + path)
+    # if netlist.init_part0 is None:
+    #     sys.exit("no .init line in " + path)
 
-    part = [0 if c in netlist.init_part0 else 1 for c in range(len(netlist.cell_names))]
+    # part = [0 if c in netlist.init_part0 else 1 for c in range(len(netlist.cell_names))]
 
     fm = FM(netlist)
-    fm.set_partition(part)
+    # fm.set_partition(part)
+    fm.set_partition(netlist)
 
     return fm
 
