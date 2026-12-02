@@ -5,3 +5,4 @@ date | tool | what was asked | what was kept |
 |Nov 23 |Copilot GPT-5.3-Codex| tests for parser and draw, and partition generator for testing | kept as is| 
 |Nov 23 |Claude Sonnet 5.5| syntax aid for using heaps in gainbuckets | syntax| 
 |Nov 23 |Claude Sonnet 5.5| syntax aid for sys commands and arg parsing in run.py as well as output formatting | syntax| 
+|Dec 2 |Claude Sonnet 5.5| additional test cases in generated-tests branch | entire folder | 
