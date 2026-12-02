@@ -2,8 +2,9 @@
 from modules.draw import draw_svg
 from modules.fm import FM
 from modules.parser import parse_netlist, parse_partition
-
+import random
 import sys 
+from time import monotonic
 
 
 def format_output(fm):
@@ -33,11 +34,36 @@ def run_pass(path):
     sys.stdout.write(format_output(fm))
 
 
-def run_part(path):
+def run_part(path, starts=50): 
+    # random.seed()
+    deadline = monotonic() + 115 
     fm = setup_fm(path)
-    fm.run()
 
-    sys.stdout.write(format_output(fm))
+    best_cut = fm.cutset
+    best_output = format_output(fm)
+
+    if fm.has_initial_partition == True:
+        fm.set_partition(fm.netlist, use_init = True)
+        fm.run()
+        best_cut = fm.cutset
+        best_output = format_output(fm)
+
+    #try several different starting partitions (if not given) and return the best cut
+    else:
+        for start in range(starts):
+            if monotonic() >= deadline or best_cut == 0:
+                break 
+
+            if start > 0:
+                fm.set_partition(fm.netlist, use_init = False)
+
+            fm.run(deadline=deadline)
+
+            if fm.cutset < best_cut:
+                best_cut = fm.cutset
+                best_output = format_output(fm)
+
+    sys.stdout.write(best_output)
 
 
 def run_draw(netlist_path, partition_path):

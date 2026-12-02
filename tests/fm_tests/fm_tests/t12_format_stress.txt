@@ -1,0 +1,15 @@
+# format stress: comments, blank lines, tabs, odd spacing
+
+.cells c1 c2 c3 c4 c10 c11 c0 c9 c5 c6 c8 c7
+  .net	n0   c10	c9   # net 0
+
+  .net	n2   c11	c6   # net 2
+  .net	n7   c7	c4   # net 7
+  .net	n5   c5	c8	c2   # net 5
+  .net	n6   c4	c8   # net 6
+
+  .net	n4   c3	c2   # net 4
+  .net	n3   c11	c3	c0   # net 3
+
+  .net	n1   c10	c6	c1   # net 1
+  .net	n8   c9	c7   # net 8

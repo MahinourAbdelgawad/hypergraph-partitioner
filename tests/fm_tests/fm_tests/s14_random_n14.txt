@@ -1,0 +1,20 @@
+.cells c5 c8 c7 c4 c3 c11 c1 c2 c10 c13 c0 c9 c6 c12
+.net n15 c13 c9
+.net n8 c2 c4 c7
+.net n13 c13 c11
+.net n2 c5 c10 c13 c9
+.net n10 c6 c0 c4
+.net n16 c0 c3
+.net n7 c6 c13 c0 c3
+.net n18 c3 c0
+.net n6 c4 c11
+.net n0 c12 c4
+.net n14 c3 c7
+.net n17 c1 c2
+.net n12 c6 c0 c8 c3
+.net n9 c2 c6 c11
+.net n3 c12 c4 c0 c13
+.net n5 c8 c7 c1 c12
+.net n4 c8 c5 c11 c3
+.net n1 c6 c2 c8
+.net n11 c12 c9

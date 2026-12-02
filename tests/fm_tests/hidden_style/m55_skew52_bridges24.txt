@@ -1,0 +1,188 @@
+.cells top/u1/r1 top/u2/r3 top/u7/r4 top/u0/r1 top/u3/r5 top/u1/r0 top/u4/r6 top/u7/r2 top/u3/r6 top/u0/r0 top/u0/r6 top/u6/r2 top/u6/r4 top/u1/r3 top/u7/r0 top/u7/r5 top/u2/r1 top/u0/r3 top/u7/r3 top/u5/r0 top/u4/r4 top/u3/r3 top/u1/r5 top/u1/r4 top/u1/r2 top/u3/r0 top/u4/r2 top/u3/r1 top/u3/r4 top/u6/r6 top/u4/r1 top/u5/r1 top/u2/r2 top/u5/r4 top/u2/r5 top/u0/r5 top/u6/r1 top/u5/r5 top/u5/r6 top/u4/r0 top/u6/r5 top/u3/r2 top/u7/r1 top/u2/r4 top/u2/r6 top/u5/r2 top/u2/r0 top/u5/r3 top/u6/r0 top/u4/r5 top/u6/r3 top/u4/r3 top/u0/r2 top/u1/r6 top/u0/r4
+.net n149 top/u3/r5 top/u3/r1 top/u4/r4
+.net n179 top/u0/r6 top/u5/r6 top/u0/r0 top/u2/r2 top/u7/r2 top/u0/r5
+.net n118 top/u1/r5 top/u5/r4 top/u0/r6 top/u2/r1
+.net n14 top/u1/r6 top/u4/r1
+.net n131 top/u4/r4 top/u3/r3 top/u1/r0 top/u0/r5 top/u4/r2 top/u7/r4
+.net n22 top/u2/r1 top/u5/r4
+.net n70 top/u0/r0 top/u5/r5 top/u4/r6 top/u5/r3
+.net n111 top/u6/r3 top/u6/r4 top/u0/r4 top/u6/r6 top/u6/r1
+.net n20 top/u3/r0 top/u3/r6
+.net n85 top/u6/r3 top/u1/r3 top/u3/r2
+.net n56 top/u1/r5 top/u7/r5 top/u0/r1 top/u2/r0
+.net n95 top/u0/r6 top/u1/r3 top/u6/r1 top/u7/r4 top/u3/r5 top/u0/r1
+.net n102 top/u4/r1 top/u1/r0 top/u0/r4 top/u6/r1 top/u0/r3 top/u7/r4
+.net n169 top/u4/r5 top/u7/r2
+.net n33 top/u0/r4 top/u0/r6
+.net n137 top/u1/r1 top/u3/r5 top/u5/r0 top/u3/r1
+.net n61 top/u6/r4 top/u1/r5 top/u2/r1 top/u1/r3 top/u3/r3
+.net n19 top/u1/r2 top/u3/r6
+.net n32 top/u3/r5 top/u0/r4
+.net n6 top/u3/r4 top/u1/r4
+.net n39 top/u7/r3 top/u6/r2
+.net n148 top/u3/r4 top/u2/r4 top/u4/r3 top/u5/r0
+.net n158 top/u0/r2 top/u7/r2 top/u5/r6
+.net n10 top/u4/r3 top/u6/r6
+.net n132 top/u2/r3 top/u2/r4 top/u3/r2
+.net n74 top/u1/r0 top/u7/r3 top/u1/r4 top/u3/r4
+.net n127 top/u3/r2 top/u4/r5 top/u7/r0 top/u0/r5
+.net n128 top/u3/r3 top/u1/r0 top/u2/r6
+.net n125 top/u3/r2 top/u6/r4 top/u0/r3 top/u2/r3 top/u7/r3 top/u4/r2
+.net n45 top/u5/r0 top/u4/r4
+.net n152 top/u5/r4 top/u2/r3
+.net n99 top/u2/r6 top/u3/r2 top/u4/r1 top/u6/r2 top/u3/r3
+.net n59 top/u2/r5 top/u2/r2 top/u1/r5 top/u4/r6 top/u0/r5
+.net n17 top/u4/r6 top/u2/r3
+.net n143 top/u0/r4 top/u3/r6 top/u5/r0 top/u6/r3 top/u2/r1 top/u5/r1
+.net n93 top/u3/r2 top/u4/r0 top/u2/r1 top/u4/r1
+.net n97 top/u3/r6 top/u1/r0 top/u6/r1 top/u1/r1
+.net n65 top/u2/r2 top/u6/r4
+.net n183 top/u5/r6 top/u6/r3 top/u5/r2
+.net n77 top/u3/r5 top/u0/r0 top/u5/r1
+.net n26 top/u3/r1 top/u1/r1
+.net n11 top/u6/r6 top/u7/r5
+.net n151 top/u5/r3 top/u1/r4 top/u0/r6 top/u5/r5
+.net n133 top/u2/r4 top/u7/r5 top/u4/r5 top/u7/r1 top/u4/r4 top/u3/r0
+.net n68 top/u2/r1 top/u5/r0 top/u1/r2 top/u3/r0
+.net n73 top/u4/r2 top/u0/r0 top/u3/r6 top/u7/r5
+.net n134 top/u0/r4 top/u4/r0 top/u4/r3 top/u2/r2 top/u5/r1 top/u3/r1
+.net n157 top/u5/r6 top/u0/r2 top/u7/r2
+.net n83 top/u5/r4 top/u3/r3
+.net n49 top/u7/r1 top/u4/r2
+.net n165 top/u1/r5 top/u0/r5 top/u2/r4 top/u0/r2 top/u5/r4
+.net n166 top/u1/r6 top/u0/r5 top/u5/r6 top/u7/r2
+.net n170 top/u5/r6 top/u7/r2 top/u0/r2 top/u0/r3 top/u4/r3
+.net n91 top/u6/r0 top/u1/r4
+.net n72 top/u7/r5 top/u1/r2 top/u4/r6 top/u6/r6
+.net n178 top/u5/r3 top/u0/r2 top/u5/r6 top/u3/r5
+.net n18 top/u2/r3 top/u1/r2
+.net n4 top/u0/r3 top/u5/r3
+.net n2 top/u1/r5 top/u7/r4
+.net n76 top/u0/r5 top/u2/r1 top/u1/r0 top/u7/r3 top/u5/r1
+.net n147 top/u7/r5 top/u7/r0 top/u5/r0 top/u1/r6
+.net n130 top/u2/r6 top/u4/r0 top/u2/r3
+.net n50 top/u2/r4 top/u4/r2
+.net n38 top/u6/r0 top/u7/r3
+.net n81 top/u1/r4 top/u7/r0 top/u0/r3 top/u5/r1
+.net n180 top/u5/r6 top/u0/r2 top/u5/r0 top/u3/r0 top/u7/r2
+.net n5 top/u5/r3 top/u1/r4
+.net n100 top/u1/r1 top/u6/r0 top/u4/r6
+.net n173 top/u6/r3 top/u5/r6
+.net n154 top/u7/r5 top/u2/r0 top/u2/r5
+.net n75 top/u4/r5 top/u4/r2 top/u5/r4 top/u1/r5 top/u7/r3
+.net n181 top/u5/r6 top/u4/r3 top/u0/r2
+.net n121 top/u0/r1 top/u2/r5
+.net n41 top/u2/r5 top/u4/r5
+.net n52 top/u7/r3 top/u4/r1 top/u1/r6 top/u3/r3
+.net n86 top/u1/r1 top/u0/r0 top/u6/r6
+.net n44 top/u4/r4 top/u6/r1
+.net n186 top/u0/r1 top/u6/r1 top/u0/r2 top/u7/r2 top/u2/r2
+.net n144 top/u6/r2 top/u3/r6 top/u3/r1 top/u1/r5
+.net n182 top/u7/r2 top/u6/r3
+.net n66 top/u5/r2 top/u3/r5 top/u2/r3
+.net n34 top/u0/r6 top/u0/r5
+.net n108 top/u3/r2 top/u5/r4 top/u3/r5 top/u3/r3 top/u7/r3
+.net n13 top/u3/r3 top/u4/r1
+.net n103 top/u5/r4 top/u4/r3
+.net n174 top/u0/r2 top/u1/r6 top/u7/r2 top/u6/r6 top/u2/r2
+.net n177 top/u5/r3 top/u0/r2 top/u3/r6 top/u6/r0
+.net n24 top/u6/r5 top/u7/r0
+.net n138 top/u2/r0 top/u2/r6 top/u6/r5 top/u4/r0 top/u5/r2
+.net n162 top/u7/r2 top/u0/r2
+.net n105 top/u6/r1 top/u1/r5 top/u5/r5 top/u1/r4 top/u1/r2 top/u6/r0
+.net n96 top/u0/r0 top/u7/r0 top/u2/r4 top/u1/r0
+.net n62 top/u2/r4 top/u1/r6 top/u0/r0 top/u7/r0 top/u1/r1
+.net n58 top/u1/r4 top/u3/r6 top/u2/r4 top/u0/r1 top/u6/r4
+.net n0 top/u3/r2 top/u2/r0
+.net n23 top/u5/r4 top/u6/r5
+.net n115 top/u7/r5 top/u1/r3
+.net n57 top/u4/r4 top/u1/r1 top/u2/r3 top/u3/r6 top/u5/r0
+.net n9 top/u4/r3 top/u0/r1
+.net n3 top/u7/r4 top/u0/r3
+.net n27 top/u2/r2 top/u1/r1
+.net n141 top/u6/r3 top/u5/r1 top/u6/r6 top/u3/r6 top/u3/r0
+.net n112 top/u2/r2 top/u4/r2
+.net n117 top/u1/r5 top/u1/r4 top/u6/r5 top/u3/r0 top/u4/r2 top/u2/r3
+.net n175 top/u0/r2 top/u7/r4 top/u7/r2
+.net n55 top/u4/r1 top/u6/r2 top/u4/r3 top/u5/r5 top/u6/r3 top/u7/r4
+.net n167 top/u7/r0 top/u7/r2
+.net n163 top/u4/r5 top/u0/r2 top/u0/r5 top/u0/r4
+.net n159 top/u7/r2 top/u0/r2 top/u5/r6
+.net n98 top/u3/r4 top/u0/r1
+.net n109 top/u1/r5 top/u0/r1 top/u3/r2 top/u3/r3
+.net n35 top/u0/r5 top/u6/r4
+.net n153 top/u2/r2 top/u0/r1 top/u6/r2
+.net n29 top/u1/r3 top/u5/r1
+.net n176 top/u3/r5 top/u7/r2
+.net n155 top/u5/r6 top/u7/r2
+.net n47 top/u5/r2 top/u0/r0
+.net n146 top/u7/r4 top/u4/r5
+.net n37 top/u2/r6 top/u6/r0
+.net n160 top/u5/r6 top/u7/r2 top/u0/r2
+.net n145 top/u5/r4 top/u3/r2
+.net n36 top/u2/r6 top/u6/r4
+.net n150 top/u5/r3 top/u7/r1
+.net n114 top/u5/r5 top/u5/r4 top/u2/r5 top/u1/r1 top/u4/r2 top/u1/r6
+.net n60 top/u7/r5 top/u3/r2 top/u3/r0 top/u2/r3 top/u6/r4
+.net n31 top/u3/r5 top/u4/r0
+.net n43 top/u6/r3 top/u6/r1
+.net n40 top/u6/r2 top/u2/r5
+.net n164 top/u4/r1 top/u1/r5 top/u5/r6 top/u0/r2 top/u0/r0
+.net n7 top/u3/r4 top/u1/r0
+.net n46 top/u5/r0 top/u0/r0
+.net n67 top/u6/r0 top/u0/r6 top/u4/r4 top/u0/r0 top/u3/r3
+.net n129 top/u0/r0 top/u6/r5 top/u6/r2 top/u0/r5
+.net n168 top/u0/r2 top/u1/r6
+.net n69 top/u0/r1 top/u4/r2 top/u0/r6 top/u5/r4
+.net n82 top/u0/r6 top/u7/r4 top/u4/r3
+.net n63 top/u6/r0 top/u3/r1 top/u6/r4 top/u5/r1
+.net n140 top/u0/r1 top/u0/r5 top/u3/r5
+.net n30 top/u1/r3 top/u4/r0
+.net n12 top/u7/r5 top/u3/r3
+.net n15 top/u1/r6 top/u5/r5
+.net n107 top/u3/r1 top/u1/r6 top/u5/r0 top/u3/r4 top/u6/r0 top/u2/r6
+.net n104 top/u7/r4 top/u4/r2
+.net n119 top/u3/r2 top/u2/r2 top/u7/r5 top/u4/r1
+.net n113 top/u2/r1 top/u3/r6
+.net n136 top/u2/r1 top/u5/r4 top/u1/r4 top/u5/r2 top/u3/r0
+.net n123 top/u4/r6 top/u6/r6 top/u4/r3 top/u5/r2 top/u3/r3
+.net n42 top/u6/r3 top/u4/r5
+.net n88 top/u7/r4 top/u4/r0 top/u3/r2 top/u3/r4
+.net n87 top/u5/r5 top/u7/r4 top/u1/r1 top/u6/r6
+.net n101 top/u2/r6 top/u4/r3
+.net n80 top/u2/r2 top/u1/r1 top/u0/r4 top/u1/r3
+.net n16 top/u5/r5 top/u4/r6
+.net n21 top/u3/r0 top/u2/r1
+.net n84 top/u6/r3 top/u1/r6
+.net n124 top/u6/r2 top/u5/r5 top/u1/r6
+.net n53 top/u3/r1 top/u0/r4 top/u6/r5 top/u0/r0 top/u3/r2 top/u1/r5
+.net n25 top/u7/r0 top/u3/r1
+.net n120 top/u6/r3 top/u0/r1
+.net n79 top/u0/r3 top/u4/r2
+.net n64 top/u4/r3 top/u5/r0 top/u7/r4 top/u4/r6 top/u4/r2
+.net n51 top/u1/r5 top/u6/r6
+.net n110 top/u3/r1 top/u4/r3 top/u4/r6 top/u4/r1 top/u5/r4
+.net n1 top/u2/r0 top/u1/r5
+.net n48 top/u7/r1 top/u5/r2
+.net n8 top/u1/r0 top/u0/r1
+.net n90 top/u7/r3 top/u4/r2 top/u0/r5 top/u5/r0 top/u2/r5
+.net n78 top/u4/r6 top/u1/r2
+.net n161 top/u0/r2 top/u7/r2
+.net n92 top/u7/r3 top/u2/r6 top/u7/r1
+.net n94 top/u0/r1 top/u3/r1 top/u5/r0
+.net n172 top/u5/r2 top/u6/r1 top/u7/r2 top/u0/r2 top/u0/r4
+.net n142 top/u1/r6 top/u1/r3
+.net n139 top/u1/r4 top/u4/r3 top/u4/r1 top/u2/r6
+.net n106 top/u6/r3 top/u6/r6 top/u6/r4 top/u3/r2 top/u5/r4
+.net n126 top/u4/r5 top/u2/r3 top/u0/r6
+.net n116 top/u5/r5 top/u3/r5 top/u3/r6 top/u4/r4 top/u4/r1 top/u3/r2
+.net n71 top/u4/r1 top/u0/r3
+.net n122 top/u4/r3 top/u3/r4 top/u4/r4 top/u6/r2 top/u1/r1 top/u4/r1
+.net n54 top/u7/r5 top/u0/r0 top/u0/r5 top/u4/r6 top/u2/r5
+.net n156 top/u0/r2 top/u5/r6
+.net n185 top/u7/r2 top/u5/r6 top/u3/r2
+.net n184 top/u5/r6 top/u6/r5 top/u7/r2
+.net n135 top/u1/r1 top/u4/r5 top/u3/r5
+.net n171 top/u7/r1 top/u5/r0 top/u6/r6 top/u7/r2 top/u4/r4
+.net n28 top/u5/r1 top/u2/r2
+.net n89 top/u3/r3 top/u4/r2 top/u2/r1

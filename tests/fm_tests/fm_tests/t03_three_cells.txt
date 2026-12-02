@@ -1,0 +1,3 @@
+.cells c1 c0 c2
+.net n1 c0 c2
+.net n0 c1 c2

@@ -2,6 +2,7 @@
 import math
 import heapq
 import random
+from time import monotonic
 
 class GainBuckets:
     def __init__(self, pmax):
@@ -283,11 +284,13 @@ class FM:
             self.part_counts[curr] -= 1
             self.part_counts[other] += 1
 
+
+    def has_initial_partition(self):
+        return self.has_initial_partition
+
             
         
-
-
-    def run_pass(self):
+    def run_pass(self, deadline = None):
         # build buckets
         self.set_buckets()
 
@@ -295,7 +298,7 @@ class FM:
         # record cutset after every mve
         moves = []
         cuts = [self.cutset]  # cuts[k] = cut after the first k moves
-        while True:
+        while deadline is None or monotonic() < deadline:
             cell = self.select_base_cell()
             if cell is None:
                 break
@@ -310,14 +313,14 @@ class FM:
         return cuts, keep 
 
 
-    def run(self):
+    def run(self, deadline = None):
         #run until it stops improviing
         history = []
 
-        while True:
+        while deadline is None or monotonic() < deadline:
             before = self.cutset
 
-            self.run_pass()
+            self.run_pass(deadline=deadline)
             history.append(self.cutset)
 
             if self.cutset >= before:

@@ -1,0 +1,9 @@
+.cells c3 c2 c4 c6 c0 c1 c9 c5 c7 c8
+.net n3 c1 c7
+.net n6 c9 c0 c6
+.net n0 c5 c2 c7
+.net n5 c4 c6 c8 c3
+.net n4 c1 c7
+.net n7 c5 c9
+.net n1 c7 c2 c5
+.net n2 c2 c7 c5

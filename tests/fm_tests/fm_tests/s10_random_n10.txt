@@ -1,0 +1,15 @@
+.cells 7 3 1 2 9 8 6 10 4 5
+.net n8 9 5 4 10
+.net n6 3 5 1 9
+.net n4 5 10
+.net n12 5 3 9
+.net n7 4 2 1
+.net n2 6 10 1 2
+.net n11 6 10
+.net n5 8 2 1 9
+.net n0 2 3 7
+.net n10 3 10
+.net n1 1 9 4
+.net n13 3 9
+.net n3 4 1
+.net n9 2 3 10

@@ -1,0 +1,43 @@
+.cells B13 cell11 u1 B6 U14 a_2 _g12 u15 Z10 u8 _g5 cell4 Z3 a_9 U0 U7
+.net n13 B6 a_9
+.net n29 _g5 U7
+.net n19 Z3 u15
+.net n24 a_2 u15 Z3
+.net n2 B13 U0
+.net n35 U14 _g5
+.net n17 u15 u1
+.net n34 _g5 cell11 U14
+.net n41 U0 u8 a_2 B13
+.net n21 a_2 Z3 u1
+.net n6 B13 u8
+.net n20 Z3 _g12
+.net n30 U14 _g5
+.net n9 u8 Z10
+.net n5 B13 Z10
+.net n23 u15 _g12 Z3
+.net n38 Z3 u1 _g5
+.net n1 a_9 U0
+.net n3 B13 Z10
+.net n39 _g12 Z3 a_9 u1
+.net n12 U0 Z10 B6
+.net n25 Z3 u15 u1 a_2
+.net n22 _g12 u1 u15 Z3
+.net n10 B6 B13
+.net n33 cell4 _g5 cell11 U14
+.net n32 U14 cell11 _g5 U7
+.net n4 u8 Z10
+.net n18 u1 _g12 a_2
+.net n27 cell11 U14
+.net n11 u8 B6 B13
+.net n16 u1 _g12
+.net n0 a_9 B6
+.net n7 Z10 a_9 u8
+.net n15 Z3 _g12
+.net n40 Z3 u8 B6 a_9
+.net n28 U7 U14
+.net n36 U14 U7 _g5 cell11
+.net n14 a_2 Z3
+.net n37 U14 cell4 U7
+.net n8 U0 u8 Z10 B6
+.net n31 _g5 cell11 U14
+.net n26 cell4 cell11

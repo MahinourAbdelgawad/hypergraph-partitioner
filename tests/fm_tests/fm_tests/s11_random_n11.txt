@@ -1,0 +1,16 @@
+.cells xa094 xb6f9 x7bf3 xaf93 xd9da x43a7 xd513 xbcaf x5454 x5b37 x0ac0
+.net n5 xd513 x5b37
+.net n9 xd9da x43a7 xd513
+.net n14 xd513 xaf93 x7bf3 x43a7
+.net n4 xa094 xb6f9 xd9da
+.net n11 x5b37 xd9da xbcaf xaf93
+.net n1 xd9da xa094
+.net n2 xa094 x0ac0 xaf93 x43a7
+.net n7 xaf93 x5b37 xa094 xbcaf
+.net n6 x43a7 xd513
+.net n3 xd9da x5b37
+.net n8 xb6f9 xd513 xd9da xbcaf
+.net n10 xd9da xa094 x7bf3 xb6f9
+.net n12 x7bf3 x0ac0 xaf93 xd9da
+.net n0 x5b37 xd513
+.net n13 x5b37 xd9da

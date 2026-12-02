@@ -1,0 +1,13 @@
+.cells cell4 U0 _g12 u15 U7 u1 a_9 a_2 _g5 Z10 B13 Z3 u8 B6 U14 cell11
+.net n0 B13 U7 U14 cell4 _g12 u1
+.net n6 U0 B6 U7 B13
+.net n2 u8 B6 cell11 U14 Z3
+.net n3 Z10 u8 U0 cell4 Z3 u1
+.net n7 Z10 a_2 u15 a_9 Z3
+.net n9 Z10 U7 u8
+.net n10 a_2 B6 cell4 u1
+.net n11 a_9 Z10 _g12 U14 _g5
+.net n8 cell11 u15 u1 B6 Z3
+.net n5 cell4 B6 u8 Z3
+.net n4 U0 u8 a_2
+.net n1 U14 B13 cell11 Z3 a_9

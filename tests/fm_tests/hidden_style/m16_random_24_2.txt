@@ -1,0 +1,25 @@
+.cells top/u1/r4 top/u0/r5 top/u2/r0 top/u1/r2 top/u0/r2 top/u0/r3 top/u0/r4 top/u1/r0 top/u1/r3 top/u0/r6 top/u1/r5 top/u1/r6 top/u2/r1 top/u1/r1 top/u0/r0 top/u0/r1
+.net n14 top/u1/r0 top/u0/r5 top/u0/r0 top/u0/r6 top/u0/r3 top/u0/r4
+.net n1 top/u0/r2 top/u0/r3 top/u1/r2 top/u0/r6
+.net n0 top/u2/r1 top/u0/r6 top/u1/r4 top/u1/r2
+.net n20 top/u2/r1 top/u0/r1 top/u1/r3 top/u1/r4 top/u1/r1 top/u0/r2
+.net n8 top/u0/r0 top/u1/r2 top/u1/r5
+.net n19 top/u0/r1 top/u1/r4 top/u0/r4 top/u1/r1 top/u0/r3
+.net n2 top/u2/r1 top/u0/r6 top/u1/r6 top/u1/r1
+.net n10 top/u2/r0 top/u1/r4 top/u0/r1 top/u1/r2 top/u1/r6 top/u0/r5
+.net n3 top/u1/r1 top/u1/r3 top/u2/r1
+.net n18 top/u1/r2 top/u1/r0 top/u0/r0 top/u1/r5 top/u1/r4
+.net n12 top/u1/r0 top/u0/r2 top/u0/r1 top/u1/r6 top/u0/r4 top/u2/r1
+.net n4 top/u0/r5 top/u0/r0 top/u0/r6 top/u1/r5 top/u0/r3
+.net n15 top/u0/r4 top/u1/r0 top/u1/r2 top/u0/r2 top/u0/r5
+.net n6 top/u1/r6 top/u0/r3 top/u0/r1 top/u0/r2 top/u2/r1 top/u1/r2
+.net n22 top/u1/r1 top/u1/r5 top/u1/r2 top/u0/r3 top/u0/r6 top/u1/r0
+.net n13 top/u2/r0 top/u1/r1 top/u0/r1 top/u1/r5 top/u1/r2
+.net n7 top/u0/r3 top/u0/r0 top/u0/r2
+.net n16 top/u0/r1 top/u1/r1 top/u2/r0 top/u1/r0 top/u0/r5
+.net n9 top/u1/r1 top/u0/r3 top/u1/r5
+.net n17 top/u2/r0 top/u1/r5 top/u1/r2 top/u0/r2
+.net n21 top/u0/r1 top/u1/r6 top/u1/r4 top/u0/r0 top/u0/r2 top/u0/r3
+.net n23 top/u1/r2 top/u0/r6 top/u1/r6
+.net n11 top/u1/r2 top/u1/r4 top/u0/r6 top/u1/r0 top/u1/r1
+.net n5 top/u0/r5 top/u1/r5 top/u2/r1
