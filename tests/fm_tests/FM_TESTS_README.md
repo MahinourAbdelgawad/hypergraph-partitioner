@@ -10,3 +10,5 @@ brute = exact optimum (n<=16); planted = best whole-cluster split; known = analy
 then greedily fixed (loose: a good FM should often beat it); none = no bound.
 allowed = bound + max(1, floor(0.15*bound)). The instructor's reference may be lower
 than these proxies on planted cases, so also compare to your own multi-start best.
+
+ python check_fm.py --sub ../../ --timeout 120 --log logs2

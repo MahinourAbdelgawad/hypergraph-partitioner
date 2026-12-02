@@ -1,0 +1,13 @@
+case:    s06_random_n6
+status:  PASS
+detail:  PASS
+time:    0.02s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/s06_random_n6.txt
+
+===== STDOUT =====
+CUT 4
+PART0 1 3 4 5
+PART1 2 6
+
+===== STDERR =====
+

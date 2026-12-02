@@ -1,0 +1,13 @@
+case:    s11_random_n11
+status:  PASS
+detail:  PASS
+time:    0.02s
+rerun:   cd /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner && python3 run.py part /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/s11_random_n11.txt
+
+===== STDOUT =====
+CUT 6
+PART0 x0ac0 x5454 x7bf3 xb6f9
+PART1 x43a7 x5b37 xa094 xaf93 xbcaf xd513 xd9da
+
+===== STDERR =====
+
