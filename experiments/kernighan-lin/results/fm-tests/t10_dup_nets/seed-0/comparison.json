@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t10_dup_nets.txt",
+  "seed": 0,
+  "cells": 10,
+  "nets": 8,
+  "pins": 22,
+  "methods": {
+    "kl": {
+      "cut_nets": 1,
+      "seconds": 0.00017612299780012108,
+      "part_sizes": [
+        5,
+        5
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 1,
+      "seconds": 0.007740591998299351,
+      "part_sizes": [
+        4,
+        6
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+case,cells,nets,pins,kl_cut,fm_cut,cut_winner,kl_seconds,fm_seconds,runtime_winner,comparison
+part12,12,12,31,3,2,fm,0.000293254001007881,0.01217898899994907,kl,part12/seed-0/comparison.json
+part40,40,89,268,6,5,fm,0.0012951320022693835,0.06444963000103598,kl,part40/seed-0/comparison.json
+pass1,8,7,17,3,3,tie,0.00012167399836471304,0.00017569500050740317,kl,pass1/seed-0/comparison.json
+pass2,10,9,24,5,4,fm,0.00014106200251262635,0.00020792600116692483,kl,pass2/seed-0/comparison.json

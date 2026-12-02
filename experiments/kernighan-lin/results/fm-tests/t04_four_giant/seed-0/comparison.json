@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t04_four_giant.txt",
+  "seed": 0,
+  "cells": 4,
+  "nets": 1,
+  "pins": 4,
+  "methods": {
+    "kl": {
+      "cut_nets": 1,
+      "seconds": 8.90929986780975e-05,
+      "part_sizes": [
+        2,
+        2
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 1,
+      "seconds": 0.0015113810004550032,
+      "part_sizes": [
+        2,
+        2
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

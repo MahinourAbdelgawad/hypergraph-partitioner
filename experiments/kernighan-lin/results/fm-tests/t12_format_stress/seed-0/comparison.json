@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t12_format_stress.txt",
+  "seed": 0,
+  "cells": 12,
+  "nets": 9,
+  "pins": 21,
+  "methods": {
+    "kl": {
+      "cut_nets": 2,
+      "seconds": 0.00024982299873954616,
+      "part_sizes": [
+        6,
+        6
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 2,
+      "seconds": 0.008800827999948524,
+      "part_sizes": [
+        8,
+        4
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

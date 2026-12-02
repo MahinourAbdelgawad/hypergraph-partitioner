@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/h55_balanced.txt",
+  "seed": 0,
+  "cells": 55,
+  "nets": 140,
+  "pins": 417,
+  "methods": {
+    "kl": {
+      "cut_nets": 8,
+      "seconds": 0.004673005001677666,
+      "part_sizes": [
+        27,
+        28
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 5,
+      "seconds": 0.11555748299724655,
+      "part_sizes": [
+        28,
+        27
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

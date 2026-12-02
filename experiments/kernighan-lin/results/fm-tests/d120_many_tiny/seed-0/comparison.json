@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d120_many_tiny.txt",
+  "seed": 0,
+  "cells": 120,
+  "nets": 220,
+  "pins": 546,
+  "methods": {
+    "kl": {
+      "cut_nets": 16,
+      "seconds": 0.04816983899945626,
+      "part_sizes": [
+        60,
+        60
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 8,
+      "seconds": 0.319654373000958,
+      "part_sizes": [
+        69,
+        51
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

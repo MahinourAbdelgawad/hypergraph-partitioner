@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/h200_noisy.txt",
+  "seed": 0,
+  "cells": 200,
+  "nets": 543,
+  "pins": 1733,
+  "methods": {
+    "kl": {
+      "cut_nets": 45,
+      "seconds": 0.1685505050008942,
+      "part_sizes": [
+        100,
+        100
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 45,
+      "seconds": 0.5388618940014567,
+      "part_sizes": [
+        99,
+        101
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}
