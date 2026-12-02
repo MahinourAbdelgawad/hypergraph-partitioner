@@ -33,8 +33,8 @@ def run_pass(path):
     sys.stdout.write(format_output(fm))
 
 
-def run_part(path, starts=10):
-    random.seed(26)
+def run_part(path, starts=50): #TODO: tweak starts and seed
+    # random.seed()
     fm = setup_fm(path)
 
     best_cut = fm.cutset
