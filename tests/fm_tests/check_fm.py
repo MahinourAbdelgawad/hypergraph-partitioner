@@ -104,8 +104,9 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--skip-draw", action="store_true")
     ap.add_argument("--timeout", type=int, default=120)
-    ap.add_argument("--log", default="fm_logs", help="folder for per-case logs (default fm_logs)")
+    ap.add_argument("--log", default="fm_logs", help="folder name under logs/ (default fm_logs)")
     a = ap.parse_args()
+    a.log = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", a.log)
     os.makedirs(a.log, exist_ok=True)
 
     t_start = time.time()
