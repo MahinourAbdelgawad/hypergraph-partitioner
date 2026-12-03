@@ -81,3 +81,25 @@ The experiment returns the lowest cut found. Five clusters and the centroid
 selection rule are implementation choices. Runtime includes previewing,
 embedding, clustering, and FM refinement. The baseline uses the existing FM
 pipeline, including its supplied-start behavior on inputs with `.init`.
+
+### Running KaHyPar
+
+Use the environment containing the KaHyPar Python binding. Select an existing
+KaHyPar configuration once per shell. For the standard checkout layout:
+
+```bash
+export KAHYPAR_CONFIG="$PWD/experiments/kahypar/kahypar/config/km1_kKaHyPar_sea20.ini"
+python experiments/run_experiment.py kahypar option3_fm/tests/fm/visible/part40.txt
+python experiments/run_experiment.py kahypar --visible
+python experiments/run_experiment.py kahypar --fm-tests
+python experiments/run_experiment.py kahypar --hidden-style
+python experiments/kahypar/report_kahypar.py
+```
+
+All four driver variants accept `--seed`. Any external path to the INI also
+works. The wrapper imports the installed binding and reads only the selected
+configuration. With two blocks, each cut net contributes exactly one to the
+connectivity-minus-one objective. Cells and nets have unit weight. Each block
+has capacity ceil(0.6 × cells). The original FM pipeline supplies the baseline.
+Batch results live in `experiments/kahypar/results/` and the combined Markdown,
+CSV and Matplotlib report in `experiments/kahypar/kahypar_fm_report/`.

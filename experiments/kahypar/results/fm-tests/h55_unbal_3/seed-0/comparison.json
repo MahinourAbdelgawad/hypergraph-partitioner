@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/h55_unbal_3.txt",
+  "seed": 0,
+  "cells": 55,
+  "nets": 142,
+  "pins": 414,
+  "methods": {
+    "kahypar": {
+      "cut_nets": 23,
+      "seconds": 0.028848601003119256,
+      "part_sizes": [
+        29,
+        26
+      ],
+      "partition_file": "kahypar.out"
+    },
+    "fm": {
+      "cut_nets": 13,
+      "seconds": 0.10773154500202509,
+      "part_sizes": [
+        33,
+        22
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/z5000_k2.txt",
+  "seed": 0,
+  "cells": 5000,
+  "nets": 11058,
+  "pins": 34329,
+  "methods": {
+    "kahypar": {
+      "cut_nets": 60,
+      "seconds": 0.608265170994855,
+      "part_sizes": [
+        2500,
+        2500
+      ],
+      "partition_file": "kahypar.out"
+    },
+    "fm": {
+      "cut_nets": 60,
+      "seconds": 10.860113672999432,
+      "part_sizes": [
+        2500,
+        2500
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

@@ -18,6 +18,7 @@ from run import run_part
 
 
 EXPERIMENTS = {
+    "kahypar": EXPERIMENTS_DIR / "kahypar" / "kahypar_wrapper.py",
     "kl": EXPERIMENTS_DIR / "kernighan-lin" / "kernighan_lin.py",
     "improve-init-part": EXPERIMENTS_DIR / "improve-init-part" / "improved_start.py",
 }
@@ -69,7 +70,9 @@ def run_comparison(experiment, solve, input_path, results_dir, seed):
     initial_side = [0] * (n // 2) + [1] * (n - n // 2)
     rng = random.Random(seed)
     rng.shuffle(initial_side)
-    if experiment == "improve-init-part":
+    if experiment == "kahypar":
+        side = solve(netlist, seed=seed)
+    elif experiment == "improve-init-part":
         side = solve(netlist, initial_side, rng=rng)
     else:
         side = solve(netlist, initial_side)

@@ -6,4 +6,6 @@ date | tool | what was asked | what was kept |
 |Nov 23 |Claude Sonnet 5.5| syntax aid for using heaps in gainbuckets | syntax| 
 |Nov 23 |Claude Sonnet 5.5| syntax aid for sys commands and arg parsing in run.py as well as output formatting | syntax| 
 |Dec 2 |Claude Sonnet 5.5| additional test cases in generated-tests branch | entire folder | 
-|Dec 2 |Codex GPT-6.2| KL experiment | kept logic but restructured the driver logic and result formatting | 
+|Dec 2 |Codex GPT-6.2| KL experiment | kept logic but restructured the driver logic and result formatting| 
+|Dec 2 |Codex GPT-6.2| Improved partitioning experiment | kept logic but restructured the driver logic and result formatting | 
+|Dec 2 |Codex GPT-6.2| KaHyPar experiment | kept code but manually did setup | 

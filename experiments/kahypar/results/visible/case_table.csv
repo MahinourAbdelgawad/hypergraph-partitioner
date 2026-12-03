@@ -1,0 +1,5 @@
+Case,Batch,Seed,Cells,Nets,Pins,KaHyPar cut,FM cut,Cut winner,KaHyPar ms,FM ms,Faster,KaHyPar sizes,FM sizes
+pass1,visible,0,8,7,17,3,3,Tie,3.0258750048233196,0.34929999674204737,FM,4 / 4,5 / 3
+pass2,visible,0,10,9,24,4,4,Tie,3.2878519996302202,0.36930300120729953,FM,5 / 5,6 / 4
+part12,visible,0,12,12,31,3,2,FM,3.0277879995992407,10.772374000225682,KaHyPar,6 / 6,4 / 8
+part40,visible,0,40,89,268,5,5,Tie,14.944451002520509,94.13356400182238,KaHyPar,20 / 20,20 / 20
