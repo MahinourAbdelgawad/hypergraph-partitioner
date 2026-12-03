@@ -1,12 +1,13 @@
 # Kernighan–Lin and Fiduccia–Mattheyses
 
-4 saved comparisons spanning 8–40 cells. Seeds used are 0.
+69 saved comparisons spanning 1–5000 cells. Seeds used are 0.
 
-- **Cut nets.** FM wins 3, KL wins 0, and 1 tie.
+- **Cut nets.** FM wins 40, KL wins 0, and 29 tie.
   The median paired cut difference (KL minus FM) is +1 nets.
-- **Runtime.** FM wins 0, KL wins 4, and 0 tie.
-  The median paired FM-to-KL elapsed time ratio is 21.50×.
+- **Runtime.** FM wins 17, KL wins 52, and 0 tie.
+  The median paired FM-to-KL elapsed time ratio is 4.56×.
 
+- **fm-tests** (65 comparisons). FM had the lower cut in 37, KL in 0, with 28 ties. FM was faster in 17, KL in 48, with 0 ties.
 - **visible** (4 comparisons). FM had the lower cut in 3, KL in 0, with 1 ties. FM was faster in 0, KL in 4, with 0 ties.
 
 ## Cut and runtime by input size
