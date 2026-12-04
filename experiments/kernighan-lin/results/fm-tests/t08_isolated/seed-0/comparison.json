@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t08_isolated.txt",
+  "seed": 0,
+  "cells": 14,
+  "nets": 4,
+  "pins": 10,
+  "methods": {
+    "kl": {
+      "cut_nets": 0,
+      "seconds": 0.00018184600048698485,
+      "part_sizes": [
+        7,
+        7
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 0,
+      "seconds": 0.00022438399901147932,
+      "part_sizes": [
+        5,
+        9
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

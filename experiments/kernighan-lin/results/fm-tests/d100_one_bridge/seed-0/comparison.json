@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d100_one_bridge.txt",
+  "seed": 0,
+  "cells": 100,
+  "nets": 249,
+  "pins": 736,
+  "methods": {
+    "kl": {
+      "cut_nets": 1,
+      "seconds": 0.011489274998893961,
+      "part_sizes": [
+        50,
+        50
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 1,
+      "seconds": 0.23087468400262878,
+      "part_sizes": [
+        50,
+        50
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

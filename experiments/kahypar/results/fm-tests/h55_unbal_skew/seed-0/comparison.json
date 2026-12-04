@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/h55_unbal_skew.txt",
+  "seed": 0,
+  "cells": 55,
+  "nets": 139,
+  "pins": 412,
+  "methods": {
+    "kahypar": {
+      "cut_nets": 33,
+      "seconds": 0.032581815001321957,
+      "part_sizes": [
+        26,
+        29
+      ],
+      "partition_file": "kahypar.out"
+    },
+    "fm": {
+      "cut_nets": 24,
+      "seconds": 0.1259791589982342,
+      "part_sizes": [
+        22,
+        33
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

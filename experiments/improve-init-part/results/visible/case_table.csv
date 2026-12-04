@@ -1,0 +1,5 @@
+Case,Batch,Seed,Cells,Nets,Pins,Selected cut,FM cut,Cut winner,Selected ms,FM ms,Faster,Selected sizes,FM sizes
+pass1,visible,0,8,7,17,3,3,Tie,599.5985379995545,0.32559600003878586,FM,5 / 3,5 / 3
+pass2,visible,0,10,9,24,4,4,Tie,581.0350430001563,0.3754110002773814,FM,6 / 4,6 / 4
+part12,visible,0,12,12,31,2,2,Tie,756.7468189990905,16.417991999333026,FM,4 / 8,4 / 8
+part40,visible,0,40,89,268,5,5,Tie,691.3841999994474,98.1160480005201,FM,20 / 20,20 / 20

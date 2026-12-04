@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t11_hyper_vs_graph.txt",
+  "seed": 0,
+  "cells": 9,
+  "nets": 6,
+  "pins": 18,
+  "methods": {
+    "kl": {
+      "cut_nets": 4,
+      "seconds": 0.0001558759977342561,
+      "part_sizes": [
+        4,
+        5
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 3,
+      "seconds": 0.007064987999910954,
+      "part_sizes": [
+        6,
+        3
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

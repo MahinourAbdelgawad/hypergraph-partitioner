@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d200_bignets.txt",
+  "seed": 0,
+  "cells": 200,
+  "nets": 418,
+  "pins": 2005,
+  "methods": {
+    "kl": {
+      "cut_nets": 20,
+      "seconds": 0.1708562810017611,
+      "part_sizes": [
+        100,
+        100
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 20,
+      "seconds": 0.6617342610006745,
+      "part_sizes": [
+        100,
+        100
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

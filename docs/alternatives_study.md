@@ -32,3 +32,48 @@ gain buckets with a plain scan, or several random starts with one.
 
 B. W. Kernighan and S. Lin, "An efficient heuristic procedure for partitioning graphs," Bell System
 Technical Journal, 1970 (for the problem)
+
+---
+
+https://github.com/kahypar/kahypar
+
+https://github.com/TILOS-AI-Institute/HypergraphPartitioning
+
+A Method of Improving Initial Partition
+of Fiduccia–Mattheyses Algorithm
+M. V. Sheblaev1* and A. S. Sheblaeva2**
+
+
+---
+# 1.  Kernighan–Lin on the graph you get by splitting every net into edges
+
+```Pseudocode
+function Kernighan-Lin(G(V, E)) is
+    determine a balanced initial partition of the nodes into sets A and B
+    
+    do
+        compute D values for all a in A and b in B
+        let gv, av, and bv be empty lists
+        for n := 1 to |V| / 2 do
+            find a from A and b from B, such that g = D[a] + D[b] − 2×c(a, b) is maximal
+            remove a and b from further consideration in this pass
+            add g to gv, a to av, and b to bv
+            update D values for the elements of A = A \ a and B = B \ b
+        end for
+        find k which maximizes g_max, the sum of gv[1], ..., gv[k]
+        if g_max > 0 then
+            Exchange av[1], av[2], ..., av[k] with bv[1], bv[2], ..., bv[k]
+    until (g_max ≤ 0)
+
+    return G(V, E)
+```
+
+
+# 2. KaHyPar (Karlsruhe Hypergraph Partitioning)
+ https://kahypar.org/
+ https://github.com/kahypar/kahypar
+
+
+ # 3. A Method of Improving Initial Partitionof Fiduccia–Mattheyses Algorithm (M. V. Sheblaev1* and A. S. Sheblaeva2**)
+ https://www.researchgate.net/publication/330216482_A_Method_of_Improving_Initial_Partition_of_Fiduccia-Mattheyses_Algorithm
+ 

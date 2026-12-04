@@ -1,0 +1,5 @@
+case,cells,nets,pins,improve-init-part_cut,fm_cut,cut_winner,improve-init-part_seconds,fm_seconds,runtime_winner,comparison
+part12,12,12,31,2,2,tie,0.7567468189990905,0.016417991999333026,fm,part12/seed-0/comparison.json
+part40,40,89,268,5,5,tie,0.6913841999994474,0.0981160480005201,fm,part40/seed-0/comparison.json
+pass1,8,7,17,3,3,tie,0.5995985379995545,0.00032559600003878586,fm,pass1/seed-0/comparison.json
+pass2,10,9,24,4,4,tie,0.5810350430001563,0.0003754110002773814,fm,pass2/seed-0/comparison.json

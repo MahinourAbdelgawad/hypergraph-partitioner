@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/k200_ring_hyper.txt",
+  "seed": 0,
+  "cells": 200,
+  "nets": 200,
+  "pins": 600,
+  "methods": {
+    "kahypar": {
+      "cut_nets": 4,
+      "seconds": 0.016941426998528186,
+      "part_sizes": [
+        100,
+        100
+      ],
+      "partition_file": "kahypar.out"
+    },
+    "fm": {
+      "cut_nets": 4,
+      "seconds": 0.3142284919958911,
+      "part_sizes": [
+        111,
+        89
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

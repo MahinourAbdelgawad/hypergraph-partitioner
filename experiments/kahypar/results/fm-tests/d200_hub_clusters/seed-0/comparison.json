@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d200_hub_clusters.txt",
+  "seed": 0,
+  "cells": 200,
+  "nets": 640,
+  "pins": 1983,
+  "methods": {
+    "kahypar": {
+      "cut_nets": 62,
+      "seconds": 0.06508405699423747,
+      "part_sizes": [
+        100,
+        100
+      ],
+      "partition_file": "kahypar.out"
+    },
+    "fm": {
+      "cut_nets": 59,
+      "seconds": 0.6472603250003885,
+      "part_sizes": [
+        80,
+        120
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

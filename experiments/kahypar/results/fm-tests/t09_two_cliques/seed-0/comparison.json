@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/t09_two_cliques.txt",
+  "seed": 0,
+  "cells": 16,
+  "nets": 57,
+  "pins": 114,
+  "methods": {
+    "kahypar": {
+      "cut_nets": 1,
+      "seconds": 0.002239366003777832,
+      "part_sizes": [
+        8,
+        8
+      ],
+      "partition_file": "kahypar.out"
+    },
+    "fm": {
+      "cut_nets": 1,
+      "seconds": 0.021791887003928423,
+      "part_sizes": [
+        8,
+        8
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

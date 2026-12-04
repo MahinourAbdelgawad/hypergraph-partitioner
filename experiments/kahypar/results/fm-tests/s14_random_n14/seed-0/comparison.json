@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/s14_random_n14.txt",
+  "seed": 0,
+  "cells": 14,
+  "nets": 19,
+  "pins": 54,
+  "methods": {
+    "kahypar": {
+      "cut_nets": 7,
+      "seconds": 0.003618094000557903,
+      "part_sizes": [
+        7,
+        7
+      ],
+      "partition_file": "kahypar.out"
+    },
+    "fm": {
+      "cut_nets": 6,
+      "seconds": 0.013185983996663708,
+      "part_sizes": [
+        9,
+        5
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

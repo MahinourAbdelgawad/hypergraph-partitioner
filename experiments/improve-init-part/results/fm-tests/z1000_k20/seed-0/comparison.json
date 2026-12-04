@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/z1000_k20.txt",
+  "seed": 0,
+  "cells": 1000,
+  "nets": 2680,
+  "pins": 8805,
+  "methods": {
+    "improve-init-part": {
+      "cut_nets": 83,
+      "seconds": 1.6672805390007852,
+      "part_sizes": [
+        400,
+        600
+      ],
+      "partition_file": "improve-init-part.out"
+    },
+    "fm": {
+      "cut_nets": 83,
+      "seconds": 5.197455659999832,
+      "part_sizes": [
+        400,
+        600
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

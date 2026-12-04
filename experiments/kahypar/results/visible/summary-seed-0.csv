@@ -1,0 +1,5 @@
+case,cells,nets,pins,kahypar_cut,fm_cut,cut_winner,kahypar_seconds,fm_seconds,runtime_winner,comparison
+part12,12,12,31,3,2,fm,0.0030277879995992407,0.010772374000225682,kahypar,part12/seed-0/comparison.json
+part40,40,89,268,5,5,tie,0.014944451002520509,0.09413356400182238,kahypar,part40/seed-0/comparison.json
+pass1,8,7,17,3,3,tie,0.0030258750048233196,0.00034929999674204737,fm,pass1/seed-0/comparison.json
+pass2,10,9,24,4,4,tie,0.0032878519996302202,0.00036930300120729953,fm,pass2/seed-0/comparison.json

@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d210_disjoint_7.txt",
+  "seed": 0,
+  "cells": 210,
+  "nets": 518,
+  "pins": 1545,
+  "methods": {
+    "kl": {
+      "cut_nets": 41,
+      "seconds": 0.19216840899753151,
+      "part_sizes": [
+        105,
+        105
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 0,
+      "seconds": 0.015854630000831094,
+      "part_sizes": [
+        90,
+        120
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

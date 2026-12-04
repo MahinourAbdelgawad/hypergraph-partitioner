@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/d200_hub_clusters.txt",
+  "seed": 0,
+  "cells": 200,
+  "nets": 640,
+  "pins": 1983,
+  "methods": {
+    "improve-init-part": {
+      "cut_nets": 62,
+      "seconds": 0.7407105410020449,
+      "part_sizes": [
+        120,
+        80
+      ],
+      "partition_file": "improve-init-part.out"
+    },
+    "fm": {
+      "cut_nets": 59,
+      "seconds": 0.8435717600004864,
+      "part_sizes": [
+        80,
+        120
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "input": "/media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner/tests/fm_tests/fm_tests/s11_random_n11.txt",
+  "seed": 0,
+  "cells": 11,
+  "nets": 15,
+  "pins": 46,
+  "methods": {
+    "kl": {
+      "cut_nets": 8,
+      "seconds": 0.00023616199905518442,
+      "part_sizes": [
+        5,
+        6
+      ],
+      "partition_file": "kl.out"
+    },
+    "fm": {
+      "cut_nets": 6,
+      "seconds": 0.012276935998670524,
+      "part_sizes": [
+        4,
+        7
+      ],
+      "partition_file": "fm.out"
+    }
+  }
+}
