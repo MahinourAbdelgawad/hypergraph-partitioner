@@ -6,6 +6,7 @@ import random
 import sys 
 from time import monotonic
 
+USE_INIT = True
 
 def format_output(fm):
     part0, part1 = fm.get_partitions()
@@ -43,7 +44,7 @@ def run_part(path, starts=50):
     best_output = format_output(fm)
 
     if fm.has_initial_partition == True:
-        fm.set_partition(fm.netlist, use_init = True)
+        fm.set_partition(fm.netlist, use_init = USE_INIT)
         fm.run()
         best_cut = fm.cutset
         best_output = format_output(fm)
@@ -77,6 +78,7 @@ def main(argv):
     if len(argv) == 2 and argv[0] == "pass":
         run_pass(argv[1])
     elif len(argv) == 2 and argv[0] == "part":
+        USE_INIT = False # full partitioner, ignoring any .init (full cases)
         run_part(argv[1])
     elif len(argv) == 3 and argv[0] == "draw":
         run_draw(argv[1], argv[2])
