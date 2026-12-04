@@ -9,3 +9,4 @@ date | tool | what was asked | what was kept |
 |Dec 2 |Codex GPT-6.2| KL experiment | kept logic but restructured the driver logic and result formatting| 
 |Dec 2 |Codex GPT-6.2| Improved partitioning experiment | kept logic but restructured the driver logic and result formatting | 
 |Dec 2 |Codex GPT-6.2| KaHyPar experiment | kept code but manually did setup | 
+|Dec 3 |Codex GPT-6.2| Experiments summaries | kept for reference | 
