@@ -5,14 +5,18 @@ from itertools import combinations
 from pathlib import Path
 import random
 from statistics import median
+import sys
 from time import perf_counter
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 from modules.fm import FM
 from modules.parser import Netlist, parse_netlist
 
 
-ROOT = Path(__file__).resolve().parent
 DEFAULT_INPUT = ROOT / "option3_fm/tests/fm/visible/part40.txt"
+REPORT_OUTPUT = ROOT / "outputs/report/report_results"
 
 
 def write_csv(path, headers, rows):
@@ -163,10 +167,10 @@ def main():
                         help="time one FM pass per start on the four generated grids")
     args = parser.parse_args()
     if args.time_passes:
-        time_grid_passes(start, seed, args.output or ROOT / "docs/report_results/grids")
+        time_grid_passes(start, seed, args.output or REPORT_OUTPUT / "grids")
         return
     netlist = parse_netlist(args.input)
-    output = args.output or ROOT / "docs/report_results" / args.input.stem
+    output = args.output or REPORT_OUTPUT / args.input.stem
     output.mkdir(parents=True, exist_ok=True)
     starts = balanced_starts(netlist, start, seed)
 
