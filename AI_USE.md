@@ -10,3 +10,6 @@ date | tool | what was asked | what was kept |
 |Dec 2 |Codex GPT-6.2| Improved partitioning experiment | kept logic but restructured the driver logic and result formatting | 
 |Dec 2 |Codex GPT-6.2| KaHyPar experiment | kept code but manually did setup | 
 |Dec 3 |Codex GPT-6.2| Experiments summaries | kept for reference | 
+|Dec 4 |Codex GPT-6.2| scripts to generate some charts, generated some images -- for reporting | kept | 
+|Dec 5 |Codex GPT-6.2| update README | kept only second half, rolled back old readme for the first half | 
+
