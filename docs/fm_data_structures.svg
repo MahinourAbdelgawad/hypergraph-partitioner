@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="485" viewBox="0 0 1440 485" role="img" aria-labelledby="title">
+  <title id="title">FM data structures for cell b in pass1.txt</title>
+  <rect width="1440" height="485" rx="24" fill="#f7f6ef"/>
+  <g font-family="Arial, sans-serif" fill="#142c3d">
+    <text x="45" y="61" font-size="33" font-weight="700">What FM looks up when b moves</text>
+    <g fill="#fff" stroke="#a7c9c2" stroke-width="2">
+      <rect x="44" y="104" width="407" height="176" rx="14"/>
+      <rect x="516" y="104" width="407" height="176" rx="14"/>
+      <rect x="988" y="104" width="407" height="176" rx="14"/>
+    </g>
+    <g fill="#11645d" font-size="25" font-weight="700">
+      <text x="65" y="142">Cell → nets</text>
+      <text x="537" y="142">Net → cells</text>
+      <text x="1009" y="142">Net → pin counts by side</text>
+    </g>
+    <g font-family="monospace" font-size="21">
+      <text x="65" y="181">cell_nets[b]</text>
+      <text x="65" y="225">n1, n6</text>
+      <text x="537" y="181">net_cells</text>
+      <text x="537" y="225">n1  [a, b, c]</text>
+      <text x="537" y="255">n6  [b, e]</text>
+      <text x="1009" y="181">net_distribution</text>
+      <text x="1009" y="225">n1  [2, 1] → [3, 0]</text>
+      <text x="1009" y="255">n6  [1, 1] → [2, 0]</text>
+    </g>
+    <g fill="#11645d" font-size="35" text-anchor="middle">
+      <text x="482" y="203">→</text><text x="955" y="203">→</text>
+    </g>
+    <text x="45" y="318" font-size="22">Counts are [PART0, PART1]. Moving b into PART0 changes only n1 and n6.</text>
+    <rect x="44" y="346" width="1351" height="104" rx="14" fill="#ffffff" stroke="#a7c9c2" stroke-width="2"/>
+    <text x="65" y="384" fill="#11645d" font-size="25" font-weight="700">Gain buckets</text>
+    <text x="265" y="384" font-size="22">Before the move, b is in PART1’s +2 bucket. Each bucket is a min-heap of cell IDs.</text>
+    <text x="265" y="420" font-size="22">Start at the highest tracked gain on each side. Skip stale entries at the heap top.</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380" role="img" aria-labelledby="title description">
+  <title id="title">One FM pass on pass1.txt</title>
+  <desc id="description">Compute gains, move the best legal cell, lock it, and repeat. Keep the earliest lowest cut.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#11645d"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="380" rx="24" fill="#f7f6ef"/>
+  <g font-family="Arial, sans-serif" fill="#142c3d">
+    <text x="45" y="62" font-size="33" font-weight="700">One FM pass on pass1.txt</text>
+    <g fill="#ffffff" stroke="#a7c9c2" stroke-width="2">
+      <rect x="44" y="104" width="301" height="146" rx="14"/>
+      <rect x="394" y="104" width="301" height="146" rx="14"/>
+      <rect x="744" y="104" width="301" height="146" rx="14"/>
+      <rect x="1094" y="104" width="301" height="146" rx="14"/>
+    </g>
+    <g fill="#11645d" font-weight="700" font-size="25">
+      <text x="64" y="147">1. Compute gains</text>
+      <text x="414" y="147">2. Move the best cell</text>
+      <text x="764" y="147">3. Lock and update</text>
+      <text x="1114" y="147">4. Keep the best prefix</text>
+    </g>
+    <g font-size="21">
+      <text x="64" y="188">Moving b saves two nets.</text>
+      <text x="64" y="219">Gain = +2</text>
+      <text x="414" y="188">Move b to PART0.</text>
+      <text x="414" y="219">Cut drops from 7 to 5.</text>
+      <text x="764" y="188">Lock b for this pass.</text>
+      <text x="764" y="219">Update affected gains.</text>
+      <text x="1114" y="188">Keep the earliest low of 3.</text>
+      <text x="1114" y="219">Undo any later moves.</text>
+    </g>
+    <g stroke="#11645d" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+      <path d="M349 172 H387"/>
+      <path d="M699 172 H737"/>
+      <path d="M1049 172 H1087"/>
+      <path d="M895 254 V315 H543 V254"/>
+    </g>
+    <text x="718" y="347" text-anchor="middle" font-size="21" fill="#11645d">Repeat while an unlocked cell can move legally</text>
+  </g>
+</svg>
