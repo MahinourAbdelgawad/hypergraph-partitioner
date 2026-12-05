@@ -78,6 +78,7 @@ def main(argv):
     if len(argv) == 2 and argv[0] == "pass":
         run_pass(argv[1])
     elif len(argv) == 2 and argv[0] == "part":
+        global USE_INIT 
         USE_INIT = False # full partitioner, ignoring any .init (full cases)
         run_part(argv[1])
     elif len(argv) == 3 and argv[0] == "draw":
