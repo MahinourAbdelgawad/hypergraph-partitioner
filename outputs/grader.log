@@ -1,0 +1,25 @@
+== fm final submission  submission: /media/mahi/Shared/AUC/Semesters/7- Fall 2026/Digital Design II/Project 2/hypergraph-partitioner
+
+-- core cases
+PASS  pass1
+PASS  pass2
+
+-- full cases
+PASS  part12  -- cut 2, reference 2, bound 3
+PASS  part40  -- cut 5, reference 5, bound 6
+PASS  part16  -- cut 3, reference 3, bound 4
+PASS  skew55  -- cut 17, reference 17, bound 19
+PASS  part200  -- cut 18, reference 20, bound 23
+
+Visualization (run.py draw):
+PASS  part12_draw  -- 96 shapes, all 12 names labelled
+PASS  part16_draw  -- 121 shapes, all 16 names labelled
+
+Automatic score (slides and presentation 15, GitHub history 10 and the interview 15 are marked by hand;
+ the intermediate checkpoint's 10 come from a run of --only core on November 26):
+  core cases              2/2   10.0 / 10
+  full cases              5/5   30.0 / 30
+  visualization           2/2   10.0 / 10
+  total                         50.0 / 50
+
+fm final submission: 9/9 passed

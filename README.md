@@ -133,3 +133,55 @@ python experiments/report_script.py
 # Single-pass timings on 100-, 400-, 600- and 2,500-cell grids
 python experiments/report_script.py --time-passes
 ```
+
+
+## To run draw on all tests
+```bash
+(
+  set -e
+  suite=../../tests/tests/fm
+  out=../outputs/all-svg
+  mkdir -p "$out/visible" "$out/hidden"
+  partition=$(mktemp)
+  trap 'rm -f "$partition"' EXIT
+
+  shopt -s nullglob
+  for group in visible hidden; do
+    for input in "$suite/$group/"*.txt; do
+      name=$(basename "$input" .txt)
+      case "$name" in
+        pass1|pass2) mode=pass ;;
+        *)           mode=part ;;
+      esac
+
+      python3 ../run.py "$mode" "$input" > "$partition"
+      python3 ../run.py draw "$input" "$partition" > "$out/$group/$name.svg"
+      printf 'Saved %s\n' "$out/$group/$name.svg"
+    done
+  done
+)
+```
+
+## Run all
+```python
+(
+  set -e
+  shopt -s nullglob
+
+  suite=../../tests/tests/fm
+  out=outputs/partitions
+  mkdir -p "$out/visible" "$out/hidden"
+
+  for group in visible hidden; do
+    for input in "$suite/$group/"*.txt; do
+      name=$(basename "$input" .txt)
+      case "$name" in
+        pass1|pass2) mode=pass ;;
+        *)           mode=part ;;
+      esac
+      python3 ../run.py "$mode" "$input" > "$out/$group/$name.out"
+      printf 'Saved %s\n' "$out/$group/$name.out"
+    done
+  done
+)
+```
